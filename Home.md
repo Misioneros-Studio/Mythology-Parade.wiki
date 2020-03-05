@@ -12,6 +12,8 @@ Misioneros Studio is formed by 8 members:
 * **Marc** Ramos Gomez. Github User: @Ramsubito. Responsibility: **Audio**
 * **Roger** Pérez i Romera. Github User: @Rugiacreed. Responsibility: **QA**
 
+//here it goes a foto
+
 ***
 # Mythology Parade
 ![](https://github.com/Misioneros-Studio/Project2/blob/master/docs/Images/screenshot.JPG)
