@@ -1,9 +1,13 @@
-# Tech Tree
+# Game Start
 
+# 
+# Investigation & Currencies
+_Try using zoom on the Tech Tree to clearly see each node_
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Tech_Tree.png)
 
-# Units
+#Buildings & Production
 
+# Units
 ## Combat Units
 | UNIT NAME | SPRITE | DAMAGE | HEALTH | RANGE | SPEED | DESCRIPTION |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
@@ -47,4 +51,4 @@
 |Mare| ![](https://d2mods.info/resources/infinitum/images/anims-shadow-animated.gif)|30|Increases all ally units damage by 5 in a 4 tiles radius|
 |Valkyrie| ![](https://d2mods.info/resources/infinitum/images/anims-blackhalfdragon-animated.gif)|60|Reduces influence of enemy buildings by 10 every 5 seconds in a 3 tiles radius|
 
-
+# Combat System
