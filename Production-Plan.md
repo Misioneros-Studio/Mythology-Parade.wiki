@@ -1,7 +1,15 @@
 # Introduction
 In this document we will stablish the guidelines to follow in matters of organization, timing, timelines, scheduling and team dynamics.
 # Schedule
-Due to the bad quality of photos, you can click the link below contains the calendar with all the planning or zoom in. <br>
+Due to the bad quality of photos, you can click the link below contains the calendar with all the planning or zoom in.
+The project is planned to be performed in 14 weeks, from February to July. The phases will be this ones:
+* Planning
+* Pre-Production
+* Production
+* Testing
+* Pre-Launch
+* Launch
+<br> <br>
 https://calendar.google.com/calendar/b/1?cid=ZG0yNXFrM2dmbm1iZGIwY2d2ODNmZnFlOGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
 
 ### February
