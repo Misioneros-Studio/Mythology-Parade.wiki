@@ -1,13 +1,13 @@
 # Units
 ## Combat Units
-| UNIT NAME | SPRITE | DAMAGE | HEALTH | RANGE | SPEED |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-|Spear Soldier| ![](https://d2mods.info/resources/infinitum/images/anims-amnishsoldier-animated.gif)  | 25 | 110 | 1 | 2 | 
-|Assassin| ![](https://d2mods.info/resources/infinitum/images/anims-githzerai-animated.gif)  | 15 | 100 | 1 | 4 | 
-|Explorer| ![](https://d2mods.info/resources/infinitum/images/anims-razorangel-animated.gif)  | 15 | 80 | 1 | 6 | 
-|Priest| ![](https://d2mods.info/resources/infinitum/images/anims-wizard3-animated.gif)  | 20 | 130 | 2 | 2 | 
-|Melee Soldier| ![](https://d2mods.info/resources/infinitum/images/anims-barbarian1sword-animated.gif) <br> ![](https://d2mods.info/resources/infinitum/images/anims-upperclasstowniemale-animated.gif)  | 20 | 130 | 1 | 2 | 
-|Elite Troop| ![](https://d2mods.info/resources/infinitum/images/anims-mercykiller-animated.gif) <br>![](https://d2mods.info/resources/infinitum/images/anims-godsmanguard-animated.gif)| 25 | 200 | 1 | 1 | 
+| UNIT NAME | SPRITE | DAMAGE | HEALTH | RANGE | SPEED | DESCRIPTION |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
+|Pikeman| ![](https://d2mods.info/resources/infinitum/images/anims-amnishsoldier-animated.gif)  | 25 | 110 | 1 | 2 | A tough spear soldier very useful for countering a solid front line | 
+|Assassin| ![](https://d2mods.info/resources/infinitum/images/anims-githzerai-animated.gif)  | 5 | 100 | 1 | 4 | A quick and tricky unit specialized in assassination of weak troops.| 
+|Explorer| ![](https://d2mods.info/resources/infinitum/images/anims-razorangel-animated.gif)  | 15 | 80 | 1 | 6 | A very useful scouting unit, perfect for infiltrating on enemy's territory and peeking about them "affairs"
+|Priest| ![](https://d2mods.info/resources/infinitum/images/anims-wizard3-animated.gif)  | 20 | 130 | 2 | 2 | Following its beleifs this cleric jumps into the battlefield ready to stomp his enemies from distance|
+|Footman| ![](https://d2mods.info/resources/infinitum/images/anims-barbarian1sword-animated.gif) <br> ![](https://d2mods.info/resources/infinitum/images/anims-upperclasstowniemale-animated.gif)  | 20 | 130 | 1 | 2 | A solid soldier ready to tank any enemy damage in the frontline |
+|Elite Troop| ![](https://d2mods.info/resources/infinitum/images/anims-mercykiller-animated.gif) <br>![](https://d2mods.info/resources/infinitum/images/anims-godsmanguard-animated.gif)| 25 | 200 | 1 | 1 | This guy really sets the enemy's hearts in fear. The perfect unit with no Weaknesses.
 ### Leveling
 ## Religious Units
 | UNIT NAME | SPRITE | HEALTH| EFFECT |
@@ -28,10 +28,10 @@
 ## Nordic Mythological Beasts
 | UNIT NAME | SPRITE | HEALTH| EFFECT |
 | ------------- | ------------- | ------------- | ------------- |
-|Jotnar|![](https://d2mods.info/resources/infinitum/images/anims-frostgiant-animated.gif)|1|X|
-|Draugar|![](https://d2mods.info/resources/infinitum/images/anims-sarevok-animated.gif)|1|X|
-|Fäfnir| ![](https://d2mods.info/resources/infinitum/images/anims-greaterwyvern-animated.gif)|1|X|
-|Mare| ![](https://d2mods.info/resources/infinitum/images/anims-shadow-animated.gif)|1|X|
-|Valkyrie| ![](https://d2mods.info/resources/infinitum/images/anims-blackhalfdragon-animated.gif)|1|X|
+|Jotnar|![](https://d2mods.info/resources/infinitum/images/anims-frostgiant-animated.gif)|150|Decreases all buildings defense by 50 in a radius of 1 tile|
+|Draugar|![](https://d2mods.info/resources/infinitum/images/anims-sarevok-animated.gif)|40|Decreases all enemy units Health by 20 in a 3 tiles radius|
+|Fäfnir| ![](https://d2mods.info/resources/infinitum/images/anims-greaterwyvern-animated.gif)|100|Raises all ally units health by 20 in a 3 tiles radius|
+|Mare| ![](https://d2mods.info/resources/infinitum/images/anims-shadow-animated.gif)|30|Increases all ally units damage by 5 in a 4 tiles radius|
+|Valkyrie| ![](https://d2mods.info/resources/infinitum/images/anims-blackhalfdragon-animated.gif)|60|Reduces influence of enemy buildings in a 3 tiles radius|
 
 
