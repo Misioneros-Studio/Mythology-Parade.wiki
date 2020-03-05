@@ -16,8 +16,9 @@ Misioneros Studio is formed by 8 members:
 
 ***
 # Mythology Parade
-![](https://github.com/Misioneros-Studio/Project2/blob/master/docs/Images/screenshot.JPG) <br>
-Mythology Parade is an RTS videogame done by Misioneros Studio that is about trying to impose your religion on the other ones. You will have to manage correctly your resource, units and also the path that your religion is choosing (peaceful or chaotic with it's pros and cons). As a player, you will need to put into test your strategy skills.
+<br>
+Mythology Parade is an RTS videogame done by Misioneros Studio that is about trying to impose your religion on the other ones. You will have to manage correctly your resource, units and also the path that your religion is choosing (peaceful or chaotic with it's pros and cons). As a player, you will need to put into test your strategy skills. <br>
+![](https://github.com/Misioneros-Studio/Project2/blob/master/docs/Images/screenshot.JPG)
 
 
 ***
