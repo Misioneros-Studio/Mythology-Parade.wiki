@@ -10,8 +10,7 @@ The project is planned to be performed in 14 weeks, from February to July. The p
 * Pre-Launch
 * Launch
 <br> <br>
-https://calendar.google.com/calendar/b/1?cid=ZG0yNXFrM2dmbm1iZGIwY2d2ODNmZnFlOGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ
-
+[Link to Calendar](https://calendar.google.com/calendar/b/1?cid=ZG0yNXFrM2dmbm1iZGIwY2d2ODNmZnFlOGtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 ### February
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/Planning/febrero1.JPG)
 ### March
