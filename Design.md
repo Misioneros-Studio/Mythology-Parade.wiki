@@ -1,4 +1,9 @@
+# Tech Tree
+
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Tech_Tree.png)
+
 # Units
+
 ## Combat Units
 | UNIT NAME | SPRITE | DAMAGE | HEALTH | RANGE | SPEED | DESCRIPTION |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
@@ -8,6 +13,13 @@
 |Priest| ![](https://d2mods.info/resources/infinitum/images/anims-wizard3-animated.gif)  | 20 | 130 | 2 | 2 | Following its beleifs this cleric jumps <br>into the battlefield ready to stomp his enemies from distance|
 |Footman| ![](https://d2mods.info/resources/infinitum/images/anims-barbarian1sword-animated.gif) <br> ![](https://d2mods.info/resources/infinitum/images/anims-upperclasstowniemale-animated.gif)  | 20 | 130 | 1 | 2 | A solid soldier ready to tank any enemy damage in the frontline |
 |Elite Troop| ![](https://d2mods.info/resources/infinitum/images/anims-mercykiller-animated.gif) <br>![](https://d2mods.info/resources/infinitum/images/anims-godsmanguard-animated.gif)| 25 | 200 | 1 | 1 | This guy really sets the enemy's hearts in fear.<br> The perfect unit with no Weaknesses.
+
+### Effectiveness Chart
+<p align="center">
+  <img width="500" height="500" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Effectiveness.png">
+</p>
+<br>
+
 ### Leveling
 ## Religious Units
 | UNIT NAME | SPRITE | HEALTH| EFFECT |
