@@ -22,8 +22,8 @@ Misioneros Studio is formed by 8 members:
 ## Index Of Sections
 These are the 5 different sections in which we are going to structure our research and analysis of the videogame. Feel free to navigate through them: <br/>
 
-* [General Analysis](https://github.com/MayKoder/Projecte_1_RedDot/wiki/1.-General-Analysis) <br>
-* [Design](https://github.com/MayKoder/Projecte_1_RedDot/wiki/2.-Design)<br>
-* [UI](https://github.com/MayKoder/Projecte_1_RedDot/wiki/3.-UI)<br>
-* [Audio](https://github.com/MayKoder/Projecte_1_RedDot/wiki/4.-Audio)<br>
-* [Art](https://github.com/MayKoder/Projecte_1_RedDot/wiki/5.-Art)<br>
+* [Art](https://github.com/Misioneros-Studio/Project2/wiki/Art)<br>
+* [Audio](https://github.com/Misioneros-Studio/Project2/wiki/Audio)<br>
+* [Design](https://github.com/Misioneros-Studio/Project2/wiki/Design)<br>
+* [General Analysis](https://github.com/Misioneros-Studio/Project2/wiki/General-Analysis) <br>
+* [UI](https://github.com/Misioneros-Studio/Project2/wiki/UI)<br>
