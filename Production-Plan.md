@@ -22,7 +22,7 @@ The project is planned to be performed in 14 weeks, from February to July. The p
 ### July
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/Planning/junio1.JPG)
 # Sprints
-
+* <b>1 Week - 1 Sprint<b>
 # Milestones
 
 # Risk & Contingency List
