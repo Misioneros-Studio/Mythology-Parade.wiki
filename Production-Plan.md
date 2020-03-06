@@ -1,9 +1,9 @@
 # Introduction
 In this document we will stablish the guidelines to follow in matters of organization, timing, timelines, scheduling and team dynamics.
 # Staff
-Name | Action
------------- | -------------
-Bernat Casañas | LEe
+Name | Action | Photo
+------------ | ------------- | -------------
+Bernat Casañas | Leader | ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/WhatsApp%20Image%202020-03-06%20at%2012.15.22.jpeg)
 Eudald Garrofé | Design
 Miquel Suau | Programming
 Jordi Pardo | Management
