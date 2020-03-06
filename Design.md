@@ -39,16 +39,7 @@ If the player holds pressed the right-click of the mouse and drags it will be ab
 ### Units Orders
 When a player has a certain unit/s selected can indicate the destination of the unit/s by clicking in a certain point/building/unit of the map after putting the cursor on top of it.
 
-# Combat System
-## Unit VS Unit
 
-## Unit VS Building
-
-## Unit VS Mythological Beast
-### Effectiveness Chart
-<p align="center">
-  <img width="500" height="500" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Effectiveness.png">
-</p>
 # Influence System
 # Game Start
 
@@ -97,8 +88,8 @@ These are the actions that provide you with _Prayers_ although most of them make
 |Monasteries can perform prayers instead of generating monks| +1 Prayers|-0 Sacrifice|
 
 # Tech or Research Tree
-_Try using zoom on the Tech Tree to clearly see each node_
-![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Tech_Tree.png) 
+_Try using zoom on the Tech Tree to clearly see each node or click [here](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/research%20tree.png)_
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/research%20tree.png) 
 
 # Buildings & Production 
 ## Buildings Basic Stats
@@ -200,3 +191,14 @@ The encampment is a building which principal use is producing and spawning units
 |<p align="center">Valkyrie</p>| ![](https://d2mods.info/resources/infinitum/images/anims-blackhalfdragon-animated.gif)|<p align="center">60</p>|Reduces influence of enemy buildings by 10 every 5 seconds in a 3 tiles radius|
 
 # Combat System
+## Unit VS Unit
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Unit_combat.PNG)
+
+## Unit VS Building
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/building_combat.PNG)
+## Unit VS Mythological Beast
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/beast_combat.PNG)
+### Effectiveness Chart
+<p align="center">
+  <img width="500" height="500" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Effectiveness.png">
+</p>
