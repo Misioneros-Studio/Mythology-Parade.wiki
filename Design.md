@@ -42,11 +42,22 @@ When a player has a certain unit/s selected can indicate the destination of the 
 
 
 # Influence System
+In Mythology Parade each building has a religious influence percentage. <br>Each built building has its religious influence at 100% and also generates +10% of its religion influence every 5 seconds.
+<br> A player can interfeer with this influence generation using the unit _Cleric_ or the building _Temple_.
+| Temple | Cleric |
+|------- | ------ |
+|Decreases the influence gain of buildings in a 5 tiles radius by 10% every 5 seconds. If the same ammounts of temples are found in this radius, the effect is supressed | Cleric decreases the influence gain of a building by 5% every 5 seconds |
+### Getting the influence to 0%
+When a building gets its own religion influence to 0% is automatically converted to the religion who supressed the influence, being automatically added to the buildings that one player possess.
+
+
+
+# Miracles and Disasters
 # Game Start
 
 # 
 # Currency System
-There exist 3 kinds of currencies in our game being: **Faith**, **Prayers** and **sacrifices**. 
+There exist 3 kinds of currencies in our game being: **Faith**, **Prayers** and **Sacrifices**. 
 ## Faith
 
   <img width="50" height="70" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/faith.png">
@@ -126,7 +137,7 @@ The Monasteries are the buildings focused on lending a helping hand on the playe
 ### Temple Description
 A temple is the building in charge of producing religious-kind units.
 
-Also, temples can be used by the player to apply pressure to the influence gaining of other religions buildings. Making it decreas by 15%/5s inside of a 5 tiles radius. <br>
+Also, temples can be used by the player to apply pressure to the influence gaining of other religions buildings. Making it decreas by 10%/5s inside of a 5 tiles radius. <br>
 _If two contrary religion's temples intersect its radius, the effect is lost_ 
 ### Temple Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | REQUIREMENTS |
