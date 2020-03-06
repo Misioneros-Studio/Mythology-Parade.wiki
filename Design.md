@@ -50,9 +50,32 @@ In Mythology Parade each building has a religious influence percentage. <br>Each
 ### Getting the influence to 0%
 When a building gets its own religion influence to 0% is automatically converted to the religion who supressed the influence, being automatically added to the buildings that one player possess.
 
-
-
 # Miracles and Disasters
+Miracles and Disasters are unlockable actives on the _Research Tree_ which are produced on the Fortress. Depending of in which path they have been unlocked we will talk about _Miracles_ or _Disasters_<br>
+Performing a miracle will increase your total Prayers and decrease your total Sacrifices while performing a Disaster will increase your total sacrifices and decrease your total prayers.
+## Miracles
+|MIRACLE| EFFECT | SACRIFICES | PRAYERS | REQUIRES |
+|-----|-----|-----|----- | ----- |
+|Cleric Enlightment| Increase your cleric's influence by 5% for 2 minutes |  -3 Sacrifices |+3 Prayers | At least 30 Prayers |
+|Borders Pressure| Increase your temple's influence by 5% for 3 minutes | -2 Sacrifices|+2 Prayers | At least 30 Prayers |
+|Beast Tame| Gains 1 charge for a missionary to be able to convert 1 rival M. Beast into your religion| -1 Sacrifices| +1 Prayers | At least 60 Prayers | 
+|Mass Conversion| Converts 5 random rival's units to your religion | -3 Sacrifices| +3 Prayers | At least 60 Prayers | 
+|Forced Traition| Converts a rival's temple by choice | -3 Sacrifices | +3 Prayers | At least 60 Prayers | 
+|Weakened Borders| Decreases rival's temple influence by 5% for 3 minutes| -1 Sacrifices|+1 Prayers | At least 60 Prayers | 
+|Call To Arms| Converts a rival's encampment to your religion | -3 Sacrifices | +3 Prayers |At least 60 Prayers | 
+|Golden Expansion| Decreases all rival's buildings influence by 5% for 4 minutes|-3 Sacrifices | +3 Prayers |At least 60 Prayers | 
+
+## Disasters
+|DISASTER | EFFECT | SACRIFICES | PRAYERS | REQUIRES |
+|-----|-----|-----|----- | ----- |
+|Military Pressure| Decreases rival's buildings defenses by 10 |  +3 Sacrifices | -3 Prayers |At least 30 Sacrifices |
+|Troops Inspiration| Increases all your troops damage by 2 | +2 Sacrifices|  -2 Prayers | At least 30 Sacrifices|
+|Holy Meteor| One random rival's building gets destroyed| +3 Sacrifices| -3 Prayers |At least 60 Sacrifices | 
+|Striking Fear| Reduces the defenses of a rival's building to 20 for 2 mins | +1 Sacrifices| -1 Prayers |At least 60 Sacrifices | 
+|Blood Flow| Kill 5 random rival's units | +3 Sacrifices | -3 Prayers | At least 60 Sacrifices| 
+|There's Room!| Duplicates one of your beasts by choice| +1 Sacrifices|-1 Prayers |At least 60 Sacrifices | 
+|Cold Assassination| Kills a rival's elite troop by choice | +3 Sacrifices | -3 Prayers | At least 60 Sacrifices| 
+|Animal Shelter| Kills a rival's Mythological Beast by choice|+3 Sacrifices | -3 Prayers |At least 60 Sacrifices | 
 # Game Start
 
 # 
