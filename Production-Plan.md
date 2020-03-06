@@ -3,14 +3,14 @@ In this document we will stablish the guidelines to follow in matters of organiz
 # Staff
 Name | Action | Photo
 ------------ | ------------- | -------------
-Bernat Casañas | Leader | ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/WhatsApp%20Image%202020-03-06%20at%2012.15.22.jpeg)
-Eudald Garrofé | Design
-Miquel Suau | Programming
-Jordi Pardo | Management
-Josep Sànchez | Art
-Roger Pérez | QA
-Arnau Falgueras | UI
-Marc Ramos | Audio
+Bernat Casañas | Leader | <img width="150" height="200" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/WhatsApp%20Image%202020-03-06%20at%2012.15.22.jpeg">
+Eudald Garrofé | Design | <img width="150" height="200" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/WhatsApp%20Image%202020-03-06%20at%2012.17.17.jpeg">
+Miquel Suau | Programming | <img width="150" height="200" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/IMG_20190829_114605.jpg">
+Jordi Pardo | Management | <img width="150" height="200" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/WhatsApp%20Image%202020-03-06%20at%2012.15.23.jpeg">
+Josep Sànchez | Art | <img width="150" height="200" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/WhatsApp%20Image%202020-03-06%20at%2012.15.25.jpeg">
+Roger Pérez | QA | <img width="150" height="200" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/WhatsApp%20Image%202020-03-06%20at%2012.15.23%20(1).jpeg">
+Arnau Falgueras | UI | <img width="150" height="200" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/WhatsApp%20Image%202020-03-06%20at%2012.15.24.jpeg">
+Marc Ramos | Audio | <img width="150" height="200" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/WhatsApp%20Image%202020-03-06%20at%2012.17.23.jpeg">
 
 # Schedule
 Due to the bad quality of photos, you can click the link below contains the calendar with all the planning or zoom in.
