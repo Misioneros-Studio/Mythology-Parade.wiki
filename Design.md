@@ -8,10 +8,10 @@ _Try using zoom on the Tech Tree to clearly see each node_
 # Buildings & Production 
 | BUILDING | SPRITE | DEFENSES | INFLUENCE | DMG | MAX | EFFECT |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| Castle |  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Castle_vik.PNG) <br>![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/castle_gree.PNG) | 500 | +20%/s | 25 |  1 |  | 
-| Monastery|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_gree.PNG)| 250 | +10%/s | 15 |  5 |  | 
-| Temple|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_vik.PNG) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_gree.PNG) | 200 | +10%/s | 15 |  8 |  | 
-| Encampment| ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_greek.png) | 350 | +10%/s | 20 | 7 |  | 
+| <p align="center">Castle</p> |  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Castle_vik.PNG) <br>![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/castle_gree.PNG) | <p align="center">500</p> | <p align="center">+20%/s</p> | <p align="center">25</p> |  <p align="center">1</p> |  | 
+| <p align="center">Monastery</p>|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_gree.PNG)| <p align="center">250</p> | <p align="center">+10%/s</p> | <p align="center">15</p> |  <p align="center">5</p> |  | 
+| <p align="center">Temple</p>|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_vik.PNG) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_gree.PNG) | <p align="center">200</p> | <p align="center">+10%/s</p> | <p align="center">15</p> |  <p align="center">8</p> |  | 
+| <p align="center">Encampment</p>| ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_greek.png) | <p align="center">350</p> | <p align="center">+10%/s </p>| <p align="center">20</p> | <p align="center">7 </p>|  | 
 
 # Units
 ## Combat Units
