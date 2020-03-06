@@ -11,7 +11,7 @@ _Try using zoom on the Tech Tree to clearly see each node_
 | Castle |  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Castle_vik.PNG) <br>![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/castle_gree.PNG) |  |  |  |  |  | 
 | Monastery|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_gree.PNG)|  |  |  |  |  | 
 | Temple|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_vik.PNG) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_gree.PNG) |  |  |  |  |  | 
-| Encampment|  <br> |  |  |  |  |  | 
+| Encampment| ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_greek.png) |  |  |  |  |  | 
 
 # Units
 ## Combat Units
