@@ -27,7 +27,49 @@ The project is planned to be performed in 14 weeks, from February to July. The p
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/Planning/hackn.JPG)
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/Planning/slack.JPG)
 # Milestones
-
+In order to finish the videogame in time, we will divide the project in 6 milestones: planning, pre-production, production, testing, pre-launch and launch. The next are a specification of requirements for each milestone:
+* Planning:
+  * Game Pillars.
+  * Basis of the game.
+* Pre-Production:
+  * Welcome page.
+  * Art Bible.
+  * Audio Bible.
+  * GDD.
+  * TDD.
+  * UI Document.
+  * QA Document.
+  * Production Plan.
+  * Power Ponit Pitch.
+* Production:
+  * Motor of the videogame.
+  * Import all art.
+  * Import all audio.
+  * Economy of the game.
+  * Religions.
+  * Faith System.
+  * Buildings.
+  * Construction mode.
+  * State Machine.
+  * Combat System.
+  * Sound Timming.
+  * Troops System.
+  * Stats.
+  * Skill Tree.
+  * Win System.
+* Testing:
+  * Game Dificulty.
+  * Bug identify.
+  * Funny Game.
+  * Can we add/remove something?
+* Pre-Launch:
+  * Polish.
+  * Alpha Branch.
+  * Bug Testing.
+* Launch:
+  * Bug Solving.
+  * Polish.
+  * Release.
 # Risk & Contingency List
 
 # Post-Sprints and Meetings
