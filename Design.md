@@ -39,17 +39,64 @@ If the player holds pressed the right-click of the mouse and drags it will be ab
 ### Units Orders
 When a player has a certain unit/s selected can indicate the destination of the unit/s by clicking in a certain point/building/unit of the map after putting the cursor on top of it.
 
-# Gameplay Features
-
 # Combat System
+## Unit VS Unit
+
+## Unit VS Building
+
+## Unit VS Mythological Beast
+### Effectiveness Chart
+<p align="center">
+  <img width="500" height="500" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Effectiveness.png">
+</p>
 # Influence System
 # Game Start
-# 
-# Currency System & Research
-There exist 3 kinds of currencies in our game being: **Faith**, **Prayers** and **sacrifices**. 
-### Faith
-This currency is the one used to produce units and buildings
 
+# 
+# Currency System
+There exist 3 kinds of currencies in our game being: **Faith**, **Prayers** and **sacrifices**. 
+## Faith
+
+  <img width="50" height="70" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/faith.png">
+
+This currency is the one used to produce units and buildings. It works like the master coin for any improvement the player wants to perform into his religion.
+ ### Obtaining Faith
+Faith is generated every second for each player starting with a rate of: +2 faith/s. This rate can be improved by producting monks on a Monastery as it's explained below. [LINK]
+
+## Sacrfices
+  <img width="50" height="50" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/sacrifice.png">
+
+_Sacrifices_ are the points needed for the player to product certain unlocked nodes on the "Tech Tree" [LINK] on the "Chaotic Path". There are stablished margins that force the player to have an X amount of _Sacrifices_ in order to start producing certain stuff. See here" [LINK]
+
+### Obtaining Sacrifices
+These are the actions that provide you with _Sacrifices_ although most of them make you lose _Prayers_ too.
+| Action | Sacrifices Gained | Prayers Lost |
+| ------ | ----------------- | ------------ |
+|1 Rival unit killed with initiative| +1 Sacrifice|-1 Prayers|
+|1 Elite unit killed with initiative| +2 Sacrifice|-2 Prayers|
+|1 M. Beast killed with initiative| +2 Sacrifice|-2 Prayers|
+|1 Enemy Temple destroyed| +1 Sacrifice|-1 Prayers|
+|1 Encampment destroyed| +2 Sacrifice|-2 Prayers|
+|Monasteries can perform sacrifices instead of generating monks| +1 Sacrifice|-0 Prayers|<br>
+
+## Prayers
+<img width="50" height="50" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/prayer.png">
+
+_Prayers_ are the points needed for the player to product certain unlocked nodes on the "Tech Tree" [LINK] on the "Lawful Path". There are stablished margins that force the player to have an X amount of _Prayers_ in order to start producing certain stuff. See here" [LINK]
+
+## Obtaining Prayers
+These are the actions that provide you with _Prayers_ although most of them make you lose _Sacrifices_ too.
+
+| Action | Prayers Gained | Sacrifices Lost |
+| ------ | ----------------- | ------------ |
+|1 rival Unit converted| +2 Prayers|-1 Sacrifice|
+|1 rival Temple converted| +1 Prayers|-2 Sacrifice|
+|1 rival Encampment converted| +2 Prayers|-2 Sacrifice|
+|1 rival Monastery converted| +1 Prayers|-2 Sacrifice|
+|1 rival M.Beast converted| +2 Prayers|-2 Sacrifice|
+|Monasteries can perform prayers instead of generating monks| +1 Prayers|-0 Sacrifice|
+
+# Tech or Research Tree
 _Try using zoom on the Tech Tree to clearly see each node_
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Tech_Tree.png) 
 
@@ -123,10 +170,6 @@ The encampment is a building which principal use is producing and spawning units
 |<p align="center">Footman</p>| ![](https://d2mods.info/resources/infinitum/images/anims-barbarian1sword-animated.gif) <br> ![](https://d2mods.info/resources/infinitum/images/anims-upperclasstowniemale-animated.gif)  | <p align="center">20</p> | <p align="center">130</p> | <p align="center">1</p> | <p align="center">2</p> | A solid soldier ready to tank any enemy damage in the frontline |
 |<p align="center">Elite Troop</p>| ![](https://d2mods.info/resources/infinitum/images/anims-mercykiller-animated.gif) <br>![](https://d2mods.info/resources/infinitum/images/anims-godsmanguard-animated.gif)| <p align="center">25</p> | <p align="center">200</p> | <p align="center">1</p> | <p align="center">1</p> | This guy really sets the enemy's hearts in fear.<br> The perfect unit with no Weaknesses.
 
-### Effectiveness Chart
-<p align="center">
-  <img width="500" height="500" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Effectiveness.png">
-</p>
 <br>
 
 ### Leveling
