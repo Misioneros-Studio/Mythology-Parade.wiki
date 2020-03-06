@@ -8,7 +8,8 @@ To begin with these are the fundamental Game Pillars of Mythology Parade.
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Game_Pillars.png)<br>
 _Try using zoom to clearly see each node or click [here](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Game_Pillars.png)_
 
-
+# VICTORY CONDITION
+# ARTIFICIAL INTELLIGENCE
 # Narrative Structure
 ## Player Contextualization:
 “It is said that only the ones who step harder are able to leave his footprints on the history’s path. Your moment of choosing has arrived: Will you let be stepped on by other faith’s believers? Will you take the initiative to avoid it seeking peace and understanding or you will be merciless to anyone who differs from your beliefs?”<br><br>
@@ -198,7 +199,27 @@ The encampment is a building which principal use is producing and spawning units
 
 <br>
 
-### Leveling
+### Leveling System
+All units unless for the Elite ones and Mythological Beasts have 3 levels, each unit can level up by killing a certain amount of enemy units or destroying X enemy buildings. <br><br>
+Each level has a specific amount of XP to be filled. Once the XP for the current level is filled the player is able to promote a unit, upgrading its stats. <br>
+
+#### Gaining XP
+| Action | XP Gained |
+| ----- | ---------- |
+| Killing an enemy unit | +300xp |
+| Destroying an enemy building | +500xp | <br>
+
+#### Upgrading Units
+
+| UNIT | LVL 1 | LVL 2 | LVL 3 |
+| ---- | ----- | ----- | ----- |
+| Footman | 3000xp <br> +10 HP | 6500xp  <br> +5 DMG | 9500xp  <br> +10 HP |
+| Pikeman | 3000xp  <br> +1 SPD | 6000xp  <br> +10 HP | 9500xp  <br> +5 DMG |
+| Assassin| 3500xp  <br>+5 DMG | 6500xp  <br> +10 HP | 9500xp  <br> +1 SPD |
+| Priest | 3000xp  <br> +10 HP | 6000xp  <br> +10 HP | 9500xp  <br> +5 DMG |
+| Cleric| 3000xp  <br> +2% Influence | 6000xp  <br> +2% Influence | - |
+| Missionary| 3000xp  <br> +10 HP  | 6000xp  <br> Can convert units below 35% HP | - |
+
 ## Religious Units
 | UNIT NAME | SPRITE | HEALTH| EFFECT |
 | ------------- | ------------- | ------------- | ------------- |
@@ -226,14 +247,37 @@ The encampment is a building which principal use is producing and spawning units
 |<p align="center">Valkyrie</p>| ![](https://d2mods.info/resources/infinitum/images/anims-blackhalfdragon-animated.gif)|<p align="center">60</p>|Reduces influence of enemy buildings by 10 every 5 seconds in a 3 tiles radius|
 
 # Combat System
+Following, here is how will work the running of certain entities being engaged in combat <br>
+### Effectiveness Chart
+First, it exists some kind of Rock-Paper-Scissors in a combat of a unit Vs another unit. In which: <br><br>
+Pikeman > **Footman** > Assassin <br>
+Footman > **Assassin** > Priest <br>
+Assassin > **Priest** > Pikeman <br>
+Priest > **Pikeman** > Footman <br>
+
+Attacking a unity you are strong against will provide your unit with a x2 on Damage.<br><br>
+Attacking a unity you are weak against will penalize your unit with a /2 on Damage. <br><br>
+Attacking a unity you are neutral against not buff/debuff will be applied to the fight.<br><br>
+
+<p align="center">
+  <img width="400" height="400" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Effectiveness.png">
+</p>
+
+
 ## Unit VS Unit
-![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Unit_combat.PNG)
+Flowchart that shows how a fight between two rival units will work:<br>
+It is clear that if two units are engaged in combat, they won't change its focus to another unit which started to attack them later until they defeat the one in which the focus has been set at the start of the fight.
+<p align="center">
+  <img width="600" height="600" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Unit_combat.PNG">
 
 ## Unit VS Building
-![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/building_combat.PNG)
-## Unit VS Mythological Beast
-![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/beast_combat.PNG)
-### Effectiveness Chart
+As this flowchart shows, when attacking an enemy building, your unit will receive the building base damage each time the building receives damage until your unit dies, the building is destroyed or you order the unit to stop attacking.
 <p align="center">
-  <img width="500" height="500" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Effectiveness.png">
-</p>
+  <img width="600" height="600" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/building_combat.PNG">
+
+## Unit VS Mythological Beast
+Since Mythological beasts are unable to damage other units and are only radius-passive providers a fight with them will conclude or your units being unable to kill the Beast or actually killing it.
+<p align="center">
+  <img width="310" height="440" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/beast_combat.PNG">
+
+
