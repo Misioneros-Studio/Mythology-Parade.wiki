@@ -6,38 +6,51 @@ _Try using zoom on the Tech Tree to clearly see each node_
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Tech_Tree.png) 
 
 # Buildings & Production 
+## Buildings Basic Stats
 | BUILDING | SPRITE | DEFENSES | INFLUENCE | DMG | MAX | EFFECT |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| <p align="center">Castle</p> |  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Castle_vik.PNG) <br>![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/castle_gree.PNG) | <p align="center">500</p> | <p align="center">+20%/5s</p> | <p align="center">25</p> |  <p align="center">1</p> |  | 
+| <p align="center">Fortress</p> |  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Castle_vik.PNG) <br>![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/castle_gree.PNG) | <p align="center">500</p> | <p align="center">+20%/5s</p> | <p align="center">25</p> |  <p align="center">1</p> |  | 
 | <p align="center">Monastery</p>|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_gree.PNG)| <p align="center">250</p> | <p align="center">+10%/5s</p> | <p align="center">15</p> |  <p align="center">5</p> |  | 
 | <p align="center">Temple</p>|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_vik.PNG) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_gree.PNG) | <p align="center">200</p> | <p align="center">+10%/5s</p> | <p align="center">15</p> |  <p align="center">8</p> |  | 
 | <p align="center">Encampment</p>| ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_greek.png) | <p align="center">350</p> | <p align="center">+10%/5s </p>| <p align="center">20</p> | <p align="center">7 </p>|  | 
 
-## Castle Production
+## Buildings production & Description
+
+### Fortress Description
+The Fortress is the last back-line of your religion. From here you will be researching new paths for your religion and producing buildings to expand your influence or your military-hand.<br>
+
+If a religion's fortress is destroyed, the religion will retire and assume its loss.
+### Castle Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | 
 | ------------- | ------------- | ------------- | ------------- |
 | Monastery | Building |  200 faith | 3 '|
 | Temple | Building | 200 faith | 2:30 ' |
 | Encampment | Building | 200 faith | 3:20 ' |<br>
 
-## Monastery Production
+### Monastery Description
+The Monasteries are the buildings focused on lending a helping hand on the player with his resources-gaining and also exchanging between his different currencies.
+### Monastery Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | 
 | ------------- | ------------- | ------------- | ------------- |
 | Monk | Unit|  0 | 1:30 '|
 | Chaotic pts| Resource | 40 faith | 2 ' |
 | Lawful pts| Resource | 40 faith | 2 ' |<br>
 
-## Temple Production
+### Temple Description
+A temple is the building in charge of producing religious-kind units.
+
+Also, temples can be used by the player to apply pressure to the influence gaining of other religions buildings. Making it decreas by 15%/5s inside of a 5 tiles radius. <br>
+_If two contrary religion's temples intersect its radius, the effect is lost_ 
+### Temple Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | REQUIREMENTS |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | Cleric | Unit|  150 faith | 1:30 '| At least 10 lps|
 | Missionary | Unit | 150 faith | 1:30 ' | Unlocked at the tree|
 | Priest | Unit|  100 faith  | 1 ' | Unlocked at the tree |
 
-Also, temples can be used by the player to apply pressure to the influence gaining of other religions buildings. Making it decreasy by 15%/5s inside of a 5 tiles radius. <br>
-_If two contrary religion's temples intersect its radius, the effect is lost_ 
 
-## Encampment Production
+### Encampment Description
+### Encampment Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | REQUIREMENTS |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 | Footman| Unit |  150 faith | 1 '| None |
