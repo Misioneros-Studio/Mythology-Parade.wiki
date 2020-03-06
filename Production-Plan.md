@@ -22,7 +22,10 @@ The project is planned to be performed in 14 weeks, from February to July. The p
 ### July
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/Planning/junio1.JPG)
 # Sprints
-* <b>1 Week - 1 Sprint<b>
+* <b>1 Week - 1 Sprint:<b> We will meet up every morning to plan up the week and review what we did and what can we improve.
+* <b>Group meetings:<b> Group meetings will be every monday at 14:00. We also have a channel in Slack and we speak to each other in the pertinent subchanel (like design, art, etc).<br>
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/Planning/hackn.JPG)
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/docs/Images/Planning/slack.JPG)
 # Milestones
 
 # Risk & Contingency List
