@@ -6,12 +6,12 @@ _Try using zoom on the Tech Tree to clearly see each node_
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Tech_Tree.png) 
 
 # Buildings & Production 
-| BUILDING | SPRITE | DEFENSES | INFLUENCE GAIN | PROUCTION | EFFECT |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| Castle |  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Castle_vik.PNG) <br>![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/castle_gree.PNG) |  |  |  |  |  | 
-| Monastery|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_gree.PNG)|  |  |  |  |  | 
-| Temple|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_vik.PNG) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_gree.PNG) |  |  |  |  |  | 
-| Encampment| ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_greek.png) |  |  |  |  |  | 
+| BUILDING | SPRITE | DEFENSES | INFLUENCE | DMG | MAX | EFFECT |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
+| Castle |  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Castle_vik.PNG) <br>![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/castle_gree.PNG) | 500 | +20%/s | 25 |  1 |  | 
+| Monastery|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_gree.PNG)| 250 | +10%/s | 15 |  5 |  | 
+| Temple|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_vik.PNG) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_gree.PNG) | 200 | +10%/s | 15 |  8 |  | 
+| Encampment| ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_greek.png) | 350 | +10%/s | 20 | 7 |  | 
 
 # Units
 ## Combat Units
