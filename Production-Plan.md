@@ -1,5 +1,17 @@
 # Introduction
 In this document we will stablish the guidelines to follow in matters of organization, timing, timelines, scheduling and team dynamics.
+# Staff
+Name | Action
+------------ | -------------
+Bernat Casañas | LEe
+Eudald Garrofé | Design
+Miquel Suau | Programming
+Jordi Pardo | Management
+Josep Sànchez | Art
+Roger Pérez | QA
+Arnau Falgueras | UI
+Marc Ramos | Audio
+
 # Schedule
 Due to the bad quality of photos, you can click the link below contains the calendar with all the planning or zoom in.
 The project is planned to be performed in 14 weeks, from February to July. The phases will be this ones:
@@ -71,7 +83,18 @@ In order to finish the videogame in time, we will divide the project in 6 milest
   * Polish.
   * Release.
 # Risk & Contingency List
-
+Problem | Probability | Protocol
+------------ | ------------- | -------------
+Short time member Absence | High | A talk to him would be adequate 
+Long-time member Absence | Low | If it continues, a re-orientation of his role would be a good solution.
+Non/Low working member | From previous experience, Medium Probability | A talk explaining what can happen to al group if they don’t work
+Weekly sprint not competed | Mid | It can be a problem of the manager, or him. Anyway, the solution is a talk between the manager and the worker
+External Delivery not delivered | Low | An urgent meeting to talk about what have we done bad
+HacknPlan not used adequately | High | First of all, we need to meet up to see where is everybody
+Members low comunication | Mid | A meeting to say the importance to communicate 
+Harder to balance the game than expected | Mid | The designer must prepare an alternative to solve the problem
+No time for Q&A sessions | Low-Mid | QA department should say what’s going wrong
+The tasks are not accomplishing as expected | Low | Is there a big quantity of work? We probably need to change the volume of work
 # Post-Sprints and Meetings
 
 # Time Log & Estimation on Average Deviation
