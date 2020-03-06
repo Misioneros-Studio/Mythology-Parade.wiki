@@ -8,10 +8,46 @@ _Try using zoom on the Tech Tree to clearly see each node_
 # Buildings & Production 
 | BUILDING | SPRITE | DEFENSES | INFLUENCE | DMG | MAX | EFFECT |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| <p align="center">Castle</p> |  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Castle_vik.PNG) <br>![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/castle_gree.PNG) | <p align="center">500</p> | <p align="center">+20%/s</p> | <p align="center">25</p> |  <p align="center">1</p> |  | 
-| <p align="center">Monastery</p>|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_gree.PNG)| <p align="center">250</p> | <p align="center">+10%/s</p> | <p align="center">15</p> |  <p align="center">5</p> |  | 
-| <p align="center">Temple</p>|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_vik.PNG) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_gree.PNG) | <p align="center">200</p> | <p align="center">+10%/s</p> | <p align="center">15</p> |  <p align="center">8</p> |  | 
-| <p align="center">Encampment</p>| ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_greek.png) | <p align="center">350</p> | <p align="center">+10%/s </p>| <p align="center">20</p> | <p align="center">7 </p>|  | 
+| <p align="center">Castle</p> |  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Castle_vik.PNG) <br>![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/castle_gree.PNG) | <p align="center">500</p> | <p align="center">+20%/5s</p> | <p align="center">25</p> |  <p align="center">1</p> |  | 
+| <p align="center">Monastery</p>|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_gree.PNG)| <p align="center">250</p> | <p align="center">+10%/5s</p> | <p align="center">15</p> |  <p align="center">5</p> |  | 
+| <p align="center">Temple</p>|  ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_vik.PNG) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_gree.PNG) | <p align="center">200</p> | <p align="center">+10%/5s</p> | <p align="center">15</p> |  <p align="center">8</p> |  | 
+| <p align="center">Encampment</p>| ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_vik.png) <br> ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/camp_greek.png) | <p align="center">350</p> | <p align="center">+10%/5s </p>| <p align="center">20</p> | <p align="center">7 </p>|  | 
+
+## Castle Production
+| PRODUCTION | TYPE | COST | PRODUCTION TIME | 
+| ------------- | ------------- | ------------- | ------------- |
+| Monastery | Building |  200 faith | 3 '|
+| Temple | Building | 200 faith | 2:30 ' |
+| Encampment | Building | 200 faith | 3:20 ' |<br>
+
+## Monastery Production
+| PRODUCTION | TYPE | COST | PRODUCTION TIME | 
+| ------------- | ------------- | ------------- | ------------- |
+| Monk | Unit|  0 | 1:30 '|
+| Chaotic pts| Resource | 40 faith | 2 ' |
+| Lawful pts| Resource | 40 faith | 2 ' |<br>
+
+## Temple Production
+| PRODUCTION | TYPE | COST | PRODUCTION TIME | REQUIREMENTS |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+| Cleric | Unit|  150 faith | 1:30 '| At least 10 lps|
+| Missionary | Unit | 150 faith | 1:30 ' | Unlocked at the tree|
+| Priest | Unit|  100 faith  | 1 ' | Unlocked at the tree |
+
+Also, temples can be used by the player to apply pressure to the influence gaining of other religions buildings. Making it decreasy by 15%/5s inside of a 5 tiles radius. <br>
+_If two contrary religion's temples intersect its radius, the effect is lost_ 
+
+## Encampment Production
+| PRODUCTION | TYPE | COST | PRODUCTION TIME | REQUIREMENTS |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+| Footman| Unit |  150 faith | 1 '| None |
+| Explorer| Unit|  70 faith  | 1 ' | None |
+| Pikeman| Unit | 150 faith  | 1:30 ' | Unlocked at the tree|
+| Assassin| Unit|  100 faith  | 1:30 ' | At least 10 cps |
+| Elite troop| Unit|  170 faith  | 2 ' | Unlocked 3 neutral beasts |
+
+
+<br>
 
 # Units
 ## Combat Units
