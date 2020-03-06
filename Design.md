@@ -1,7 +1,55 @@
-# Game Start
+# Game Pillars
+To begin with these are the fundamental Game Pillars of Mythology Parade. 
+* Strategy
+* Paths-choice
+* Real Time
+* Resource/Units management
+<p align="center">
+  <img width="500" height="960" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Game_Pillars.png">
+</p>
 
+# Narrative Structure
+## Player Contextualization:
+“It is said that only the ones who step harder are able to leave his footprints on the history’s path. Your moment of choosing has arrived: Will you let be stepped on by other faith’s believers? Will you take the initiative to avoid it seeking peace and understanding or you will be merciless to anyone who differs from your beliefs?”<br><br>
+“The moment is now, the most influential of the mankind’s history are mobilizing in this inter-temporal scenario seeking to extend its influence to the ends of the earth and beyond the mankind’s memory.<br><br>
+“Guided by a prophet, each religion acts following the guidelines of its God using the word of the elected prophet. Rise up champions of the earth, honour your beliefs and portray which is the only true faith for the human race”<br><br>
+“You have come far, the history books of all nations around the world have already spoken of your faith, your myths, beliefs… However, there’s one last battle to be fought, the one that will decide which religions fall to the dust of time and which one will rise victorious among the rest.”
+
+## Publisher Contextualization:
+The narrative structure of our game it’s based on a last battle between the religions that have marked more the mankind and its history: From oriental Shinto to Christianism, having in between Budhism or even Greek of Egyptian mythology.<br><br>
+The origin of this battle comes from the need of the human race to prove which of all the faiths is the truthful one since there has been no clearly signs from a supposed “Creator”.<br><br>
+This battle takes place in an a-temporal scenario in which the most devotee individuals and mythological beasts of each religion assemble from afterlife in order to start a harsh fight.<br><br>
+In this inter-generational frame each religion will chose its own strategy to extend its influence amongst the rival religions, with the aim of converting its believers to its own in order of becoming an spiritual revelation to the whole mankind in the actual temporal plane.
+
+# Controls
+
+### Units Selection
+Using the left-click of the mouse the player will be able of selecting the desired unit after putting the cursor on top of it.<br><br>
+If the player holds the left click and drags the mouse, a selection square will be generated after the cursor, all the units that rest inside of this square will be selected in the moment that the player releases the left click. (Not for buildings)
+
+### Buildings Selection
+Using the left-click of the mouse the player will be able of selecting the desired buidling after putting the cursor on top of it.
+
+### UI Interaction
+The player will interact with the UI menus using the left-click to select each option.
+
+### Moving Camera
+If the player holds pressed the right-click of the mouse and drags it will be able to move the camera of the map.
+
+### Units Orders
+When a player has a certain unit/s selected can indicate the destination of the unit/s by clicking in a certain point/building/unit of the map after putting the cursor on top of it.
+
+# Gameplay Features
+
+# Combat System
+# Influence System
+# Game Start
 # 
-# Investigation & Currencies
+# Currency System & Research
+There exist 3 kinds of currencies in our game being: **Faith**, **Prayers** and **sacrifices**. 
+### Faith
+This currency is the one used to produce units and buildings
+
 _Try using zoom on the Tech Tree to clearly see each node_
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Tech_Tree.png) 
 
@@ -20,7 +68,7 @@ _Try using zoom on the Tech Tree to clearly see each node_
 The Fortress is the last back-line of your religion. From here you will be researching new paths for your religion and producing buildings to expand your influence or your military-hand.<br>
 
 If a religion's fortress is destroyed, the religion will retire and assume its loss.
-### Castle Production
+### Fortress Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | 
 | ------------- | ------------- | ------------- | ------------- |
 | Monastery | Building |  200 faith | 3 '|
