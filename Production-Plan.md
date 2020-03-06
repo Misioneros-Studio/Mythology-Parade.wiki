@@ -96,5 +96,6 @@ Harder to balance the game than expected | Mid | The designer must prepare an al
 No time for Q&A sessions | Low-Mid | QA department should say what’s going wrong
 The tasks are not accomplishing as expected | Low | Is there a big quantity of work? We probably need to change the volume of work
 # Post-Sprints and Meetings
-
+Each Monday, we will review what have we done the previous week and talk about the present week. We will calculate the average deviation to adjust it and see if someone thinks he’s overworked. In the meeting can come up a good idea to implement or modify an existent one.
 # Time Log & Estimation on Average Deviation
+At the beginning of each task, every student will put an estimation time. When the week is finished, the manager will collect all the data to calculate the average deviation and in the next week he will multiply the estimation time and the average deviation.
