@@ -34,27 +34,27 @@ _Try using zoom on the Tech Tree to clearly see each node_
 ## Religious Units
 | UNIT NAME | SPRITE | HEALTH| EFFECT |
 | ------------- | ------------- | ------------- | ------------- |
-|Monk|![](https://d2mods.info/resources/infinitum/images/anims-arundel-animated.gif)|1|If wandering in a 3 tiles radius of a monastery,<br> it increases the total faith/second generation by 0,5|
-|Cleric|![](https://d2mods.info/resources/infinitum/images/anims-reverendbrotherpoquelin-animated.gif)|100|Influences a rival building by decreasing its<br> influence by 5% every 5 seconds|
-|Missionary|![](https://d2mods.info/resources/infinitum/images/anims-dustmanmale-animated.gif)|80|Is able to convert an enemy unit in one of the player's if the unit<br> is below 30% of its health. Can perform this action 2 times before retiring|
+|<p align="center">Monk</p>|![](https://d2mods.info/resources/infinitum/images/anims-arundel-animated.gif)|<p align="center">1</p>|If wandering in a 3 tiles radius of a monastery,<br> it increases the total faith/second generation by 0,5|
+|<p align="center">Cleric</p>|![](https://d2mods.info/resources/infinitum/images/anims-reverendbrotherpoquelin-animated.gif)|<p align="center">100</p>|Influences a rival building by decreasing its<br> influence by 5% every 5 seconds|
+|<p align="center">Missionary</p>|![](https://d2mods.info/resources/infinitum/images/anims-dustmanmale-animated.gif)|<p align="center">80</p>|Is able to convert an enemy unit in one of the player's if the unit<br> is below 30% of its health. Can perform this action 2 times before retiring|
 
 ## Greek Mythological Beasts
 | UNIT NAME | SPRITE | HEALTH| EFFECT |
 | ------------- | ------------- | ------------- | ------------- |
-|Cyclop| ![](https://d2mods.info/resources/infinitum/images/anims-cyclops-animated.gif)|150|Raises all ally buildings defense by 50 in a radius of 1 tile|
-|Minotaur| ![](https://d2mods.info/resources/infinitum/images/anims-minotaur-animated.gif)|40|Decreases all enemy units Health by 20 in a 3 tiles radius| <br>
-|Chimaera|![](https://d2mods.info/resources/infinitum/images/anims-chimera-animated.gif)| 100|Raises all ally units health by 20 in a 3 tiles radius|
-|Harpy|![](https://d2mods.info/resources/infinitum/images/anims-harpy-animated.gif)|30|Increases all ally units damage by 5 in a 4 tiles radius|
-|Centaur|![](https://d2mods.info/resources/infinitum/images/anims-bariaur-animated.gif)| 60 |Reduces influence of enemy buildings in a 3 tiles radius|
+|<p align="center">Cyclop</p>| ![](https://d2mods.info/resources/infinitum/images/anims-cyclops-animated.gif)|<p align="center">150</p>|Raises all ally buildings defense by 50 in a radius of 1 tile|
+|<p align="center">Minotaur</p>| ![](https://d2mods.info/resources/infinitum/images/anims-minotaur-animated.gif)|<p align="center">40</p>|Decreases all enemy units Health by 20 in a 3 tiles radius| <br>
+|<p align="center">Chimaera</p>|![](https://d2mods.info/resources/infinitum/images/anims-chimera-animated.gif)| <p align="center">100</p>|Raises all ally units health by 20 in a 3 tiles radius|
+|<p align="center">Harpy</p>|![](https://d2mods.info/resources/infinitum/images/anims-harpy-animated.gif)|<p align="center">30</p>|Increases all ally units damage by 5 in a 4 tiles radius|
+|<p align="center">Centaur</p>|![](https://d2mods.info/resources/infinitum/images/anims-bariaur-animated.gif)| <p align="center">60</p> |Reduces influence of enemy buildings in a 3 tiles radius|
 
 
 ## Nordic Mythological Beasts
 | UNIT NAME | SPRITE | HEALTH| EFFECT |
 | ------------- | ------------- | ------------- | ------------- |
-|Jotnar|![](https://d2mods.info/resources/infinitum/images/anims-frostgiant-animated.gif)|150|Raises all ally buildings defense by 50 in a radius of 1 tile|
-|Draugar|![](https://d2mods.info/resources/infinitum/images/anims-sarevok-animated.gif)|40|Decreases all enemy units Health by 20 in a 3 tiles radius|
-|Fäfnir| ![](https://d2mods.info/resources/infinitum/images/anims-greaterwyvern-animated.gif)|100|Raises all ally units health by 20 in a 3 tiles radius|
-|Mare| ![](https://d2mods.info/resources/infinitum/images/anims-shadow-animated.gif)|30|Increases all ally units damage by 5 in a 4 tiles radius|
-|Valkyrie| ![](https://d2mods.info/resources/infinitum/images/anims-blackhalfdragon-animated.gif)|60|Reduces influence of enemy buildings by 10 every 5 seconds in a 3 tiles radius|
+|<p align="center">Jotnar</p>|![](https://d2mods.info/resources/infinitum/images/anims-frostgiant-animated.gif)|<p align="center">150</p>|Raises all ally buildings defense by 50 in a radius of 1 tile|
+|<p align="center">Draugar</p>|![](https://d2mods.info/resources/infinitum/images/anims-sarevok-animated.gif)|<p align="center">40</p>|Decreases all enemy units Health by 20 in a 3 tiles radius|
+|<p align="center">Fäfnir</p>| ![](https://d2mods.info/resources/infinitum/images/anims-greaterwyvern-animated.gif)|100</p>|Raises all ally units health by 20 in a 3 tiles radius|
+|<p align="center">Mare</p>| ![](https://d2mods.info/resources/infinitum/images/anims-shadow-animated.gif)|<p align="center">30</p>|Increases all ally units damage by 5 in a 4 tiles radius|
+|<p align="center">Valkyrie</p>| ![](https://d2mods.info/resources/infinitum/images/anims-blackhalfdragon-animated.gif)|<p align="center">60</p>|Reduces influence of enemy buildings by 10 every 5 seconds in a 3 tiles radius|
 
 # Combat System
