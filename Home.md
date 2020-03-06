@@ -1,5 +1,5 @@
 # Misioneros Studio
-Misioneros Studio is an on-going project working team due to "Project II" subject in CITM University: Videogames Design & Developments degree. Our current aim is to create a RTS videogame called **NAME** using SDL2 for our subject project.
+Misioneros Studio is an on-going project working team due to "Project II" subject in CITM University: Videogames Design & Developments degree. Our current aim is to create a RTS videogame called **Mythology Parade** using SDL2 for our subject project.
 
 Misioneros Studio is formed by 8 members:
 
