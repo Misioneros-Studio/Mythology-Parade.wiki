@@ -12,8 +12,8 @@ _Try using zoom on the Tech Tree to clearly see each node_
 | UNIT NAME | SPRITE | DAMAGE | HEALTH | RANGE | SPEED | DESCRIPTION |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 |Pikeman| ![](https://d2mods.info/resources/infinitum/images/anims-amnishsoldier-animated.gif)  | 25 | 110 | 1 | 2 | A tough spear soldier very useful<br> for countering a solid front line | 
-|Assassin| ![](https://d2mods.info/resources/infinitum/images/anims-githzerai-animated.gif)  | 5 | 100 | 1 | 4 | A quick and tricky unit specialized<br> in assassination of weak troops.| 
-|Explorer| ![](https://d2mods.info/resources/infinitum/images/anims-razorangel-animated.gif)  | 15 | 80 | 1 | 6 | A very useful scouting unit, perfect for infiltrating<br> on enemy's territory and peeking about them "affairs"
+|Assassin| ![](https://d2mods.info/resources/infinitum/images/anims-githzerai-animated.gif)  | 15 | 100 | 1 | 4 | A quick and tricky unit specialized<br> in assassination of weak troops.| 
+|Explorer| ![](https://d2mods.info/resources/infinitum/images/anims-razorangel-animated.gif)  | 5 | 80 | 1 | 6 | A very useful scouting unit, perfect for infiltrating<br> on enemy's territory and peeking about them "affairs"
 |Priest| ![](https://d2mods.info/resources/infinitum/images/anims-wizard3-animated.gif)  | 20 | 130 | 2 | 2 | Following its beleifs this cleric jumps <br>into the battlefield ready to stomp his enemies from distance|
 |Footman| ![](https://d2mods.info/resources/infinitum/images/anims-barbarian1sword-animated.gif) <br> ![](https://d2mods.info/resources/infinitum/images/anims-upperclasstowniemale-animated.gif)  | 20 | 130 | 1 | 2 | A solid soldier ready to tank any enemy damage in the frontline |
 |Elite Troop| ![](https://d2mods.info/resources/infinitum/images/anims-mercykiller-animated.gif) <br>![](https://d2mods.info/resources/infinitum/images/anims-godsmanguard-animated.gif)| 25 | 200 | 1 | 1 | This guy really sets the enemy's hearts in fear.<br> The perfect unit with no Weaknesses.
