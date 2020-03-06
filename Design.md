@@ -3,10 +3,11 @@ To begin with these are the fundamental Game Pillars of Mythology Parade.
 * Strategy
 * Paths-choice
 * Real Time
-* Resource/Units management
-<p align="center">
-  <img width="500" height="960" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Game_Pillars.png">
-</p>
+* Resource/Units management <br>
+
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Game_Pillars.png)<br>
+_Try using zoom to clearly see each node or click [here](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Game_Pillars.png)_
+
 
 # Narrative Structure
 ## Player Contextualization:
