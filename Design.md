@@ -50,6 +50,8 @@ _If two contrary religion's temples intersect its radius, the effect is lost_
 
 
 ### Encampment Description
+The encampment is a building which principal use is producing and spawning units.
+
 ### Encampment Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | REQUIREMENTS |
 | ------------- | ------------- | ------------- | ------------- |------------- |
