@@ -8,9 +8,9 @@ _Try using zoom on the Tech Tree to clearly see each node_
 # Buildings & Production 
 | BUILDING | SPRITE | DEFENSES | INFLUENCE GAIN | PROUCTION | EFFECT | DESCRIPTION | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
-| Castle |   <img width="150" height="135" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Castle_vik.PNG"><br><img width="150" height="135" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/castle_gree.PNG"> |  |  |  |  |  | 
-| Monastery|   <img width="150" height="165" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/monas_vik.PNG"><br><img width="150" height="135" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/castle_gree.PNG"> |  |  |  |  |  | 
-| Temple|   <img width="150" height="165" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_vik.PNG"><br><img width="150" height="165" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/temple_gree.PNG"> |  |  |  |  |  | 
+| Castle |   <br> |  |  |  |  |  | 
+| Monastery|   <br> |  |  |  |  |  | 
+| Temple|   <br> |  |  |  |  |  | 
 | Encampment|   <img width="150" height="135" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Castle_vik.PNG"><br><img width="150" height="135" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/castle_gree.PNG"> |  |  |  |  |  | 
 
 # Units
