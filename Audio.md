@@ -35,7 +35,7 @@ The game will not have dynamic sound, since it is an RTS there will be transitio
 ### Technology
 
 In our case since we’re not making the music,so we won’t be using any music production program ,but anyways, if we need to edit any type of audio, we will be using Audacity.
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Audacity_Logo_nofilter.svg/1200px-Audacity_Logo_nofilter.svg.png)
+![](https://www.freeiconspng.com/uploads/audacity-icon-32.jpg)
 The important thing is to use the same format and names. Format will be “.ogg” for the music and “.wav” FX.
 The name we will use is for music is music_situation.ogg, according to the situation the player is in. For example: music_BattleGreeks.ogg, music_OpenField.ogg.
 For fx will be fx_situation.wav. For example: fx_ChaoticPoints.wav, fx_BuildingChurch.wav, fx_MynotaurAttack.wav.
