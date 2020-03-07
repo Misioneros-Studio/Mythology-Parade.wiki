@@ -1,6 +1,3 @@
-Technical Design Document
-======
-
 1. [Choice of Game engine](#gamenegine) 
 1. [Code style](#codestyle) 
 1. [Platform](#platform) 
