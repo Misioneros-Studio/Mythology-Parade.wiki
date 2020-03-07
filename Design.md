@@ -8,7 +8,7 @@ In this section we are going to expose all the aspects we considered important i
 * [Research System](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#tech-or-research-tree)
 * [Miracles and Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)
 * [Buildings](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)
-* [Map](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#Map)
+* [Map](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#map)
 * [Units](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)
 * [Mythological Beasts](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts)
 * [Combat System](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#combat-system)
@@ -150,8 +150,9 @@ Performing a miracle will increase your total [Prayers ](https://github.com/Misi
 |Victory| Achieves the victory for the player's religion| - | - |At least 100 Prayers | 
 
 # Buildings & Production 
-Buildings have the main goal of expanding your controlled zone on the map. <br>
-Every production is performed in the buildings, from units to [Miracles and Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters).
+Buildings have the main goal of expanding your controlled zone on the map since each player is able to build buildings on every tile of the map. <br>
+Every production is performed in the buildings, from units to [Miracles and Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters).<br>
+Buildings count with: Defeses, Influence and Damage, also a Maximum cap of possible buildings built.
 ## Buildings Basic Stats
 | BUILDING | SPRITE | DEFENSES | INFLUENCE | DAMAGE | MAXIMUM | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
