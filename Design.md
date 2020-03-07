@@ -70,7 +70,7 @@ There exist 3 kinds of currencies in our game being: **Faith**, **Prayers** and 
 
 This currency is the one used to produce units and buildings. It works like the master coin for any improvement the player wants to perform into his religion.
  ### Obtaining Faith
-Faith is generated every second for each player starting with a rate of: +2 faith/s. This rate can be improved by producting [monks ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#religious-units)on a [Monastery ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)as it's explained [here](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#monastery-description).
+Faith is generated every second for each player starting with a rate of: +2 faith/s. This rate can be improved by producting [monks ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#religious-units) on a [Monastery ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production) as it's explained [here](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#monastery-description).
 
 ## Sacrifices
   <img width="50" height="50" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/sacrifice.png">
@@ -99,9 +99,9 @@ These are the actions that provide you with _Prayers_ although most of them make
 | Action | Prayers Gained | Sacrifices Lost |
 | ------ | ----------------- | ------------ |
 |1 rival Unit converted| +2 Prayers|-1 Sacrifice|
-|1 rival [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)converted| +1 Prayers| -2 Sacrifice|
-|1 rival [Encampment]( https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)converted| +2 Prayers| -2 Sacrifice|
-|1 rival [Monastery ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)converted| +1 Prayers|-2 Sacrifice|
+|1 rival [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production) converted| +1 Prayers| -2 Sacrifice|
+|1 rival [Encampment]( https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production) converted| +2 Prayers| -2 Sacrifice|
+|1 rival [Monastery ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production) converted| +1 Prayers|-2 Sacrifice|
 |1 rival [M. Beast](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts) converted| +2 Prayers|-2 Sacrifice|
 |Monasteries can perform prayers instead of generating [monks](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#religious-units)| +1 Prayers|-0 Sacrifice|
 
@@ -121,17 +121,17 @@ _Try using zoom on the Tech Tree to clearly see each node or click [here](https:
 
 # Miracles and Disasters
 Miracles and Disasters are unlockable actives on the _Research Tree_ which are produced on the Fortress. Depending of in which path they have been unlocked we will talk about _Miracles_ or _Disasters_<br>
-Performing a miracle will increase your total [Prayers ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#prayers)and decrease your total [Sacrifices ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#sacrfices)while performing a Disaster will increase your total [Sacrifices](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#sacrfices)and decrease your total [Prayers](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#prayers).
+Performing a miracle will increase your total [Prayers ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#prayers) and decrease your total [Sacrifices ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#sacrfices)while performing a Disaster will increase your total [Sacrifices](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#sacrfices) and decrease your total [Prayers](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#prayers).
 ## Miracles
 |MIRACLE| EFFECT | SACRIFICES | PRAYERS | REQUIRES |
 |-----|-----|-----|----- | ----- |
-|Cleric Enlightment| Increase your [Cleric's](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/#religious-units)influence by 5% for 2 minutes |  -3 Sacrifices |+3 Prayers | At least 30 Prayers |
-|Borders Pressure| Increase your [temple's ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)influence by 5% for 3 minutes | -2 Sacrifices|+2 Prayers | At least 30 Prayers |
+|Cleric Enlightment| Increase your [Cleric's](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/#religious-units) influence by 5% for 2 minutes |  -3 Sacrifices |+3 Prayers | At least 30 Prayers |
+|Borders Pressure| Increase your [temple's ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production) influence by 5% for 3 minutes | -2 Sacrifices|+2 Prayers | At least 30 Prayers |
 |Beast Tame| Gains 1 charge for a missionary to be able to convert 1 rival [M. Beast ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts) into your religion| -1 Sacrifices| +1 Prayers | At least 60 Prayers | 
 |Mass Conversion| Converts 5 random rival's units to your religion | -3 Sacrifices| +3 Prayers | At least 60 Prayers | 
-|Forced Traition| Converts a rival's [temple ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)by choice | -3 Sacrifices | +3 Prayers | At least 60 Prayers | 
-|Weakened Borders| Decreases rival's [temple ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)influence by 5% for 3 minutes| -1 Sacrifices|+1 Prayers | At least 60 Prayers | 
-|Call To Arms| Converts a rival's [encampment ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)to your religion | -3 Sacrifices | +3 Prayers |At least 60 Prayers | 
+|Forced Traition| Converts a rival's [temple ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production) by choice | -3 Sacrifices | +3 Prayers | At least 60 Prayers | 
+|Weakened Borders| Decreases rival's [temple ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production) influence by 5% for 3 minutes| -1 Sacrifices|+1 Prayers | At least 60 Prayers | 
+|Call To Arms| Converts a rival's [encampment ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production) to your religion | -3 Sacrifices | +3 Prayers |At least 60 Prayers | 
 |Golden Expansion| Decreases all rival's buildings influence by 5% for 4 minutes|-3 Sacrifices | +3 Prayers |At least 60 Prayers | 
 |Victory| Achieves the victory for the player's religion| - | - |At least 100 Prayers | 
 ## Disasters
@@ -142,7 +142,7 @@ Performing a miracle will increase your total [Prayers ](https://github.com/Misi
 |Holy Meteor| One random rival's building gets destroyed| +3 Sacrifices| -3 Prayers |At least 60 Sacrifices | 
 |Striking Fear| Reduces the defenses of a rival's building to 20 for 2 mins | +1 Sacrifices| -1 Prayers |At least 60 Sacrifices | 
 |Blood Flow| Kill 5 random rival's units | +3 Sacrifices | -3 Prayers | At least 60 Sacrifices| 
-|There's Room!| Duplicates one of your [M. Beasts](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts)by choice| +1 Sacrifices|-1 Prayers |At least 60 Sacrifices | 
+|There's Room!| Duplicates one of your [M. Beasts](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts) by choice| +1 Sacrifices|-1 Prayers |At least 60 Sacrifices | 
 |Cold Assassination| Kills a rival's [Elite unit](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units) by choice | +3 Sacrifices | -3 Prayers | At least 60 Sacrifices| 
 |Animal Shelter| Kills a rival's [Mythological Beast ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts) by choice|+3 Sacrifices | -3 Prayers |At least 60 Sacrifices | 
 |Victory| Achieves the victory for the player's religion| - | - |At least 100 Prayers | 
@@ -171,7 +171,7 @@ If a religion's fortress is destroyed, the religion will retire and assume its l
 | Tier 1 [Miracles/Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)| Miracle/Disaster| 300 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3:00 ' |
 | Tier 2 [Miracles/Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)| Miracle/Disaster| 400 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3:30 ' |
 | Tier 3 [Miracles/Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)| Miracle/Disaster| 500 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 4:00 ' |
-| Victory | [Miracles/Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)| 600 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 5:00 ' |
+| Victory | Miracles/Disasters | 600 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 5:00 ' |
 
 <br>
 
