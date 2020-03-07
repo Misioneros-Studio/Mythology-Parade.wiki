@@ -55,7 +55,7 @@ When a player has a certain unit/s selected can indicate the destination of the 
 
 # Influence System
 In Mythology Parade each building has a religious influence percentage. <br>Each built building has its religious influence at 100% and also generates +10% of its religion influence every 5 seconds.
-<br> A player can interfeer with this influence generation using the unit [Cleric](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/_edit#religious-units) or the building [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production).
+<br> A player can interfeer with this influence generation using the unit [Cleric](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/#religious-units) or the building [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production).
 | Temple | Cleric|
 |------- | ------ |
 |Decreases the influence gain of buildings in a 5 tiles radius by 10% every 5 seconds. If the same ammounts of temples are found in this radius, the effect is supressed | Cleric decreases the influence gain of a building by 5% every 5 seconds |
@@ -125,7 +125,7 @@ Performing a miracle will increase your total Prayers and decrease your total Sa
 ## Miracles
 |MIRACLE| EFFECT | SACRIFICES | PRAYERS | REQUIRES |
 |-----|-----|-----|----- | ----- |
-|Cleric Enlightment| Increase your [Cleric's](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/_edit#religious-units)influence by 5% for 2 minutes |  -3 Sacrifices |+3 Prayers | At least 30 Prayers |
+|Cleric Enlightment| Increase your [Cleric's](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/#religious-units)influence by 5% for 2 minutes |  -3 Sacrifices |+3 Prayers | At least 30 Prayers |
 |Borders Pressure| Increase your [temple's ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)influence by 5% for 3 minutes | -2 Sacrifices|+2 Prayers | At least 30 Prayers |
 |Beast Tame| Gains 1 charge for a missionary to be able to convert 1 rival M. Beast into your religion| -1 Sacrifices| +1 Prayers | At least 60 Prayers | 
 |Mass Conversion| Converts 5 random rival's units to your religion | -3 Sacrifices| +3 Prayers | At least 60 Prayers | 
@@ -192,8 +192,8 @@ _If two contrary religion's temples intersect its radius, the effect is lost_
 ### Temple Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | REQUIREMENTS |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| [Cleric](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/_edit#religious-units)| Unit|  150 faith | 1:30 '| At least 10 lps|
-| [Missionary](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/_edit#religious-units)| Unit | 150 faith | 1:30 ' | Unlocked at the tree|
+| [Cleric](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/#religious-units)| Unit|  150 faith | 1:30 '| At least 10 lps|
+| [Missionary](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/#religious-units)| Unit | 150 faith | 1:30 ' | Unlocked at the tree|
 | [Priest](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  100 faith  | 1 ' | Unlocked at the tree |
 
 
@@ -249,8 +249,8 @@ Each level has a specific amount of XP to be filled. Once the XP for the current
 | [Pikeman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| 3000xp  <br> +1 SPD | 6000xp  <br> +10 HP | 9500xp  <br> +5 DMG |
 | [Assassin](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| 3500xp  <br>+5 DMG | 6500xp  <br> +10 HP | 9500xp  <br> +1 SPD |
 | [Priest](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| 3000xp  <br> +10 HP | 6000xp  <br> +10 HP | 9500xp  <br> +5 DMG |
-| [Cleric](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/_edit#religious-units)| 3000xp  <br> +2% Influence | 6000xp  <br> +2% Influence | - |
-| [Missionary](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/_edit#religious-units)| 3000xp  <br> +10 HP  | 6000xp  <br> Can convert units below 35% HP | - |
+| [Cleric](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/#religious-units)| 3000xp  <br> +2% Influence | 6000xp  <br> +2% Influence | - |
+| [Missionary](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/#religious-units)| 3000xp  <br> +10 HP  | 6000xp  <br> Can convert units below 35% HP | - |
 
 ## Greek Mythological Beasts
 | UNIT NAME | SPRITE | HEALTH| EFFECT |
