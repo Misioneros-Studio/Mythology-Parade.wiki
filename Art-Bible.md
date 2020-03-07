@@ -35,6 +35,13 @@ Finally, all characters will be shown with the proportions between them:
 
 As we can see, there are 4 different types of troops, where the first two are the most common ones, so they are part of the most quotidian design and the other two are typical designs of the two mythologies, more espectacular. Every Spritesheet of the troops can be found in this [link](https://github.com/Misioneros-Studio/Mythology-Parade/tree/master/Art/Characters).
 
+# Buildings
+On the buildings that will be on the map, the main one will be the "Main City", then there will be three more types of constructions for each side that will be: Monastery, Temple and Military Camp. The following image shows a table where the different constructions are seen:
+
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Art/Buildings%20Table.png)
+
+You can see the Buildings Spritesheet [here](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Art/Buildings/Buildings.png). More information in the [design section](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design).
+
 # Level of Detail
 About the level of detail, we will focus on add detain in troops and buildings so we can distinguish everything more easily from the elements of the map(mountains, rivers…) because they have more detail, the terrain elements have basic colors and there is no need to draw the user attentions with these tiles.
 
@@ -60,7 +67,7 @@ The main menu screen will present the logo of the game(Seen at our principal web
 About UI animations, we will try to make the UI elements appear and disappear through transitions with the brush-stroke to make a Fade-Out, to strengthen the style of the game.
 Buttons will get darker when the player puts the mouse on top of them and when the player clicks on them.
 
-To know more about UI:
+To know more about UI in this [link](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/UI).
 
 # Technical Guide
 Every Spritesheet must be exported in .png, because allows us to use transparency and its compatible with the other parts of the game. One of our limitations is to not waste a lot of memory with the Spritesheet images, so, we will try to reduce their space putting the maximum quantity of information in the minimum space.
@@ -77,9 +84,9 @@ Every Spritesheet from every character  must have 5 moviments and 8 different di
 # References
 Principal mechanic of the game is completely original.However the art, has used some references.
 
-* Sprite of buildings are from Age of Empires II
-* Sprites of troops from Baldur’s Gate
-* Sprites os UI from Imperium and Age of Mythology
-* Sprites of terrain from these different webpages.
+* Sprite of buildings are from [Age of Empires II](https://en.wikipedia.org/wiki/Age_of_Empires_II) from this [page](https://www.spriters-resource.com/pc_computer/ageofempiresii/).
+* Sprites of troops from [Baldur’s Gate](https://en.wikipedia.org/wiki/Baldur%27s_Gate) from this [page](https://d2mods.info/resources/infinitum/index-anims-ac.html).
+* Sprites os UI from [Imperium](https://en.wikipedia.org/wiki/Imperivm:_Great_Battles_of_Rome) and [Age of Mythology](https://en.wikipedia.org/wiki/Age_of_Mythology) from this pages ([1]() & [2]()).
+* Sprites of terrain from these different webpages ([terrain](https://opengameart.org/content/grassland-tileset), [rocks](https://opengameart.org/content/castle-walls-isometric-64-x-128)).
 
 Every sprite will be modified with the watercolor brush-stroke technique to give it our own style of Mythology Parade.
