@@ -2,7 +2,7 @@
 
 ## Description of the music and audio style
 
-###Music Style
+### Music Style
 Music will be not energetic and calmed while navigating through the map, we will use an ambient music depending on the zone the player is. 
 Closer to a city: Sounds of city movement, workers, construction, voices.
 In the middle of the map: Sound of the wind, birds, an ambient music.
