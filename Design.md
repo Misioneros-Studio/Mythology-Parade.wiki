@@ -2,6 +2,11 @@ In this section we are going to expose all the aspects we considered important i
 
 * [Game Pillars](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#game-pillars)
 * [Narrative Structure](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#narrative-structure)
+* [Controls](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#controls)
+* [Influence System](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#influence-system)
+* [Currency System](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#currency-system)
+* [Research System](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#tech-or-research-tree)
+* [Narrative Structure](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#narrative-structure)
 * [Narrative Structure](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#narrative-structure)
 * [Narrative Structure](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#narrative-structure)
 * [Narrative Structure](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#narrative-structure)
