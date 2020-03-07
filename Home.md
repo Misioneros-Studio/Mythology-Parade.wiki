@@ -27,7 +27,7 @@ Mythology Parade is an RTS videogame done by Misioneros Studio that is about try
 ## Index Of Sections
 These are the 7 different sections in which we are going to structure our research and analysis of the videogame. Feel free to navigate through them: <br/>
 
-* [Art](https://github.com/Misioneros-Studio/Project2/wiki/Art)<br>
+* [Art](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Art-Bible)<br>
 * [Audio](https://github.com/Misioneros-Studio/Project2/wiki/Audio)<br>
 * [Design](https://github.com/Misioneros-Studio/Project2/wiki/Design)<br>
 * [General Analysis](https://github.com/Misioneros-Studio/Project2/wiki/General-Analysis) <br>
