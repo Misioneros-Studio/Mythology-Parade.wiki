@@ -50,10 +50,10 @@ Using the left-click of the mouse the player will be able of selecting the desir
 The player will interact with the UI menus using the left-click to select each option.
 
 ### Moving Camera
-If the player holds pressed the right-click of the mouse and drags it will be able to move the camera of the map.
+If the player holds pressed the right-click of the mouse and drags it will be able to move the camera of the [map](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#map).
 
 ### Units Orders
-When a player has a certain unit/s selected can indicate the destination of the unit/s by clicking in a certain point/building/unit of the map after putting the cursor on top of it.
+When a player has a certain unit/s selected can indicate the destination of the unit/s by clicking in a certain point/building/unit of the [map](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#map) after putting the cursor on top of it.
 
 # Influence System
 In Mythology Parade each building has a religious influence percentage. <br>Each built building has its religious influence at 100% and also generates +10% of its religion influence every 5 seconds.
@@ -150,7 +150,7 @@ Performing a miracle will increase your total [Prayers ](https://github.com/Misi
 |Victory| Achieves the victory for the player's religion| - | - |At least 100 Prayers | 
 
 # Buildings & Production 
-Buildings have the main goal of expanding your controlled zone on the map since each player is able to build buildings on every tile of the map. <br>
+Buildings have the main goal of expanding your controlled zone on the [map](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#map) since each player is able to build buildings on every tile of the [map](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#map). <br>
 Every production is performed in the buildings, from units to [Miracles and Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters).<br>
 Buildings count with: Defeses, Influence and Damage, also a Maximum cap of possible buildings built.
 ## Buildings Basic Stats
@@ -174,7 +174,7 @@ If a religion's fortress is destroyed, the religion will retire and assume its l
 | [Monastery](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building |  200 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3 '|
 | [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building | 200 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 2:30 ' |
 | [Encampment](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building | 200 faith | 3:00 ' |
-| [Mythological Beasts](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts) | M. Beast | 200 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)h | 2:00' |
+| [Mythological Beasts](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts) | M. Beast | 200 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith) | 2:00' |
 | Tier 1 [Miracles/Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)| Miracle/Disaster| 300 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3:00 ' |
 | Tier 2 [Miracles/Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)| Miracle/Disaster| 400 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3:30 ' |
 | Tier 3 [Miracles/Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)| Miracle/Disaster| 500 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 4:00 ' |
