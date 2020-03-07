@@ -8,7 +8,17 @@
 
 
 ## Layouts explained
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/UI/in%20game.png)
 
+
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/UI/credits.png)
+
+
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/UI/in%20game%20tree.png)
+
+
+
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/UI/tutorial.png)
 ## Art point of view of UI
 
 ## Sprites
