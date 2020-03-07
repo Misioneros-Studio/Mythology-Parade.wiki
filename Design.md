@@ -159,8 +159,9 @@ Performing a miracle will increase your total [Prayers ](https://github.com/Misi
 ## Buildings production & Description
 
 ### Fortress Description
-The Fortress is the last back-line of your religion. From here you will be researching new paths for your religion on the Research Tree and producing buildings to expand your influence or your military-hand. Putting it easy, this building can research and produce at the same time.<br>
-
+The Fortress is the last back-line of your religion. From here you will be researching new paths for your religion on the Research Tree and producing buildings to expand your influence or your military-hand. 
+The Fortress counts with 3 lines of production one for [Buildings](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production), another one for [Mythological Beasts](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts and a last one for [Miracles and Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters).
+Putting it easy the fortress can be researching while producing three different type of things at the same time.
 If a religion's fortress is destroyed, the religion will retire and assume its loss.
 ### Fortress Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | 
@@ -168,6 +169,7 @@ If a religion's fortress is destroyed, the religion will retire and assume its l
 | [Monastery](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building |  200 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3 '|
 | [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building | 200 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 2:30 ' |
 | [Encampment](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building | 200 faith | 3:00 ' |
+| [Mythological Beasts](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts) | M. Beast | 200 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)h | 2:00' |
 | Tier 1 [Miracles/Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)| Miracle/Disaster| 300 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3:00 ' |
 | Tier 2 [Miracles/Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)| Miracle/Disaster| 400 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3:30 ' |
 | Tier 3 [Miracles/Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)| Miracle/Disaster| 500 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 4:00 ' |
