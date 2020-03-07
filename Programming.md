@@ -12,6 +12,7 @@ Technical Design Document
 1. [Version list](#verslist) 
 1. [Build delivery method](#builds) 
 
+(Technical goals?)
 
 <a name="gamenegine"/>
 
@@ -72,17 +73,25 @@ As stated before, SDL2 natively supports Windows, Linux, Mac OSX, iOS and Androi
 A port to Android and iOS could be considered in the long run, but is not an option to be considered at the moment.
 
 To run the game, we should have at least a minimum software and hardware requirements: 
-//2GB ram
-//minim un i4
-Windows 7 (vista?)
-Nvidia de 2gb de vram I alguna de intel incorporada
+
+Hardware | Recommended requirements | Minimum requirements
+------------ | ------------- | -------------
+CPU | Intel Core i7-2720QM @ 2.2GHz ( 8 CPUs) | Intel Core i3
+GPU | Nvidia 4200M | Integred
+RAM | 8 GB | 512 MB
+Free disk space | 200 MB | 200 MB
+OS | Windows 10 / Linux 5.5.5 / Mac OS X | Windows 7
 
 <a name="perfbudged"/>
 
 Performance Budget
 ------
-The game is expected to run at stable 60fps with computers with the minimum requirements at software and hardware level. It is also expected to run at the same FPS across all the platforms. 
+The game is expected to run at stable 60fps with computers with the minimum requirements at software and hardware level. 
+
+It is also expected to run at the same FPS across all the platforms. 
+
 The game will have the option to enable or disable VSYNC, which will cap the fps at the monitor’s refresh rate. 
+
 There is also the option to change between screen resolutions to adapt to the player needs.
 
 <a name="branchwflow"/>
@@ -169,10 +178,42 @@ Code organization overview
 ------
 The code will be organized in the following way, this UML can be subjected to change while the project evolves:
 
+<p align="center">
+  <img src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/TDD/tdd_code_uml.png">
+</p>
+
 <a name="verslist"/>
 
 Version list
 ------
+### 0.1
+>Motor of the videogame<br>
+>Import all art<br>
+>Import all audio<br>
+>Economy of the game<br>
+### 0.2
+>Religions<br>
+>Faith System
+### 0.3
+>Buildings<br>
+>Construction mode
+### 0.4
+>State Machine<br>
+>Combat System
+### 0.5
+>Sound Timming
+### 0.6
+>Troops System
+### 0.7
+>Stats
+### 0.8
+>Skill Tree
+### 0.9
+>Win System<br>
+>Bug Solving<br>
+### 1.0
+>Polish<br>
+>Release<br>
 
 <a name="builds"/>
 
