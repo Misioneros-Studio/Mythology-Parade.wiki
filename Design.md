@@ -55,6 +55,13 @@ If the player holds pressed the right-click of the mouse and drags it will be ab
 ### Units Orders
 When a player has a certain unit/s selected can indicate the destination of the unit/s by clicking in a certain point/building/unit of the [map](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#map) after putting the cursor on top of it.
 
+### Isometric Tile Based
+The game will be an isometric tile-based game, meaning that units will move between tiles and buildings will be built in certain tiles.
+
+### Fog Of War
+There will be fog of war, this gameplay feature will avoid the player from seeing what’s happening in certain tiles of the map that are too far from the player’s units/building view range. 
+The fog of war will disappear when a unit gets near of it, releasing the view from the near tiles of the unit. The same effect will happen with buildings.
+
 # Influence System
 In Mythology Parade each building has a religious influence percentage. <br>Each built building has its religious influence at 100% and also generates +10% of its religion influence every 5 seconds.
 <br> A player can interfeer with this influence generation using the unit [Cleric](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/#religious-units) or the building [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production).
