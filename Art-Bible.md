@@ -22,7 +22,7 @@ Everything will be build with the program Tiled, this one provides us the power 
 The weather of the game will be a neutral day, to not draw the player attention into color changes or unnecessary shadows.
 
 # Character Troops
-Due to the characters will not be seen in a big scale or big crowds, their poses, clothes, expressions and proportions won’t be important, also all of them show similar ones. Although, it will be important to focus on their speed when walking or attacking(can be checked in the Design part).
+Due to the characters will not be seen in a big scale or big crowds, their poses, clothes, expressions and proportions won’t be important, also all of them show similar ones. Although, it will be important to focus on their speed when walking or attacking(can be checked [here](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)).
 
 However, there will be the following requirements to make any Spritesheet of the troops:
 
