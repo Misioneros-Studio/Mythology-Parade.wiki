@@ -254,6 +254,8 @@ Each level has a specific amount of XP to be filled. Once the XP for the current
 | [Cleric](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/#religious-units)| 3000xp  <br> +2% Influence | 6000xp  <br> +2% Influence | - |
 | [Missionary](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/#religious-units)| 3000xp  <br> +10 HP  | 6000xp  <br> Can convert units below 35% HP | - |
 
+# Mythological Beasts
+Mythological Beasts are units that can be produced by the [fortress](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production) and its main use is to apply passives on a certain tile-radius around them.
 ## Greek Mythological Beasts
 | UNIT NAME | SPRITE | HEALTH| EFFECT |
 | ------------- | ------------- | ------------- | ------------- |
