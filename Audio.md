@@ -83,7 +83,8 @@ Audio manager is responsible to understand the project limitations, although the
 ## 
 Music and effects, which and where:
 
-Navigation:When the playing is navigating through the map there will be different ambient tracks.
+### Navigation:
+When the playing is navigating through the map there will be different ambient tracks.
 	·Open field
 	·City
 		-Greek
@@ -91,16 +92,16 @@ Navigation:When the playing is navigating through the map there will be differen
 		-Viking
 	·Sea
 	·Approaching enemy zone
-Player actions:
+### Player actions:
 	·Obtaining resources
 	·Clicking to do some actions.
 	·Choosing buildings
 	·Choosing troops
-Effects:
+### Effects:
 	·Constructing Buildings
 	·City sounds(Blacksmith, people talking…)
 	·Troops moving
-Battle:
+### Battle:
 	·Going to battle
 	·Fighting different religions
 		-Battle Vikings
@@ -109,7 +110,7 @@ Battle:
 
 
 
-Troops:
+### Troops:
 		·Combat
 			-Assassins
 			-Barbarian
@@ -119,7 +120,7 @@ Troops:
 			-Viking elite troop
 			-Greek elite troop
 		
-·Religious troops
+               ·Religious troops
 			-Cleric
 			-Monk
 			-Missionary
@@ -137,11 +138,11 @@ Troops:
 			-Mare
 			-Valkyrie
 		
-Obtaining points:
+### Obtaining points:
 	-Obtaining chaotic points
 	-Obtaining lawful points
 	-Prayers
-UI:
+### * UI:
 	-Pause 
 	-Start button
 	-Interaction with menu buttons
