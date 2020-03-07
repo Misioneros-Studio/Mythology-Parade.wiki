@@ -71,6 +71,8 @@ Buttons will get darker when the player puts the mouse on top of them and when t
 
 To know more about UI in this [link](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/UI).
 
+You can get all the UI SpriteSheets [here](https://github.com/Misioneros-Studio/Mythology-Parade/tree/master/Art/UI).
+
 # Technical Guide
 Every Spritesheet must be exported in .png, because allows us to use transparency and its compatible with the other parts of the game. One of our limitations is to not waste a lot of memory with the Spritesheet images, so, we will try to reduce their space putting the maximum quantity of information in the minimum space.
 
@@ -88,7 +90,7 @@ Principal mechanic of the game is completely original.However the art, has used 
 
 * Sprite of buildings are from [Age of Empires II](https://en.wikipedia.org/wiki/Age_of_Empires_II) from this [page](https://www.spriters-resource.com/pc_computer/ageofempiresii/).
 * Sprites of troops from [Baldur’s Gate](https://en.wikipedia.org/wiki/Baldur%27s_Gate) from this [page](https://d2mods.info/resources/infinitum/index-anims-ac.html).
-* Sprites os UI from [Imperium](https://en.wikipedia.org/wiki/Imperivm:_Great_Battles_of_Rome) and [Age of Mythology](https://en.wikipedia.org/wiki/Age_of_Mythology) from this pages ([1]() & [2]()).
+* Sprites of UI from and [Age of Mythology] (https://en.wikipedia.org/wiki/Age_of_Mythology) from this pages ([1](https://www.spriters-resource.com/pc_computer/ageofempiresii/sheet/51448/), [2](https://www.spriters-resource.com/pc_computer/ageofempiresii/sheet/118253/), [3](https://www.spriters-resource.com/pc_computer/ageofempiresii/sheet/51447/) & [4](https://ageofempires.fandom.com/wiki/User_interface?file=Uivikings.png)) and [Imperium](https://en.wikipedia.org/wiki/Imperivm:_Great_Battles_of_Rome) from [this page](https://www.google.com/imgres?imgurl=https://media.moddb.com/images/mods/1/44/43914/menu.png&imgrefurl=https://www.moddb.com/mods/imperivm-gbr-plus&tbnid=psZP2IRCASZteM&vet=1&docid=-fL3DgH5w23NaM&w=1024&h=768&q=imperivm+menu&source=sh/x/im).
 * Sprites of terrain from these different webpages ([terrain](https://opengameart.org/content/grassland-tileset), [rocks](https://opengameart.org/content/castle-walls-isometric-64-x-128)).
 
 Every sprite will be modified with the watercolor brush-stroke technique to give it our own style of Mythology Parade.
