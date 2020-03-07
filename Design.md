@@ -8,6 +8,7 @@ In this section we are going to expose all the aspects we considered important i
 * [Research System](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#tech-or-research-tree)
 * [Miracles and Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)
 * [Buildings](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)
+* [Map](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#Map)
 * [Units](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)
 * [Mythological Beasts](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts)
 * [Combat System](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#combat-system)
@@ -213,9 +214,8 @@ The encampment is a building which principal use is producing and spawning units
 | [Pikeman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit | 150 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 1:30 ' | Unlocked at the tree|
 | [Assassin](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  100 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 1:30 ' | At least 10 cps |
 | [Elite troop ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  170 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 2 ' | Unlocked 3 neutral [Mythological Beasts](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts)|
-
-
 <br>
+# Map
 
 # Units
 ## Combat Units
