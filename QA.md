@@ -19,6 +19,5 @@ The plan created to testing the game will try to give us the more time as possib
 
 This test plan is shown in the following images:
 
-May 2020
-
+### May 2020
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/QA%20Plan/Calanedar1.PNG)
