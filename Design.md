@@ -106,7 +106,7 @@ These are the actions that provide you with _Prayers_ although most of them make
 |Monasteries can perform prayers instead of generating [monks](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#religious-units)| +1 Prayers|-0 Sacrifice|
 
 # Tech or Research Tree
-Researching is performed in the Fortress Building. <br>
+Researching is performed in the [Fortress](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)Building. <br>
 The Research Tree in Mythology Parade lets the player to research about:
 * [Units ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)- Red Nodes
 * [Buildings](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)- Blue Nodes
@@ -120,7 +120,7 @@ At the right top corner of each node is seen the estimated time to research each
 _Try using zoom on the Tech Tree to clearly see each node or click [here](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/research%20tree.png)_
 
 # Miracles and Disasters
-Miracles and Disasters are unlockable actives on the _Research Tree_ which are produced on the Fortress. Depending of in which path they have been unlocked we will talk about _Miracles_ or _Disasters_<br>
+Miracles and Disasters are unlockable actives on the _Research Tree_ which are produced on the [Fortress](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production). Depending of in which path they have been unlocked we will talk about _Miracles_ or _Disasters_<br>
 Performing a miracle will increase your total [Prayers ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#prayers) and decrease your total [Sacrifices ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#sacrfices)while performing a Disaster will increase your total [Sacrifices](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#sacrfices) and decrease your total [Prayers](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#prayers).
 ## Miracles
 |MIRACLE| EFFECT | SACRIFICES | PRAYERS | REQUIRES |
