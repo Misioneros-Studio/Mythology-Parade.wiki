@@ -82,7 +82,7 @@ These are the actions that provide you with _Sacrifices_ although most of them m
 | Action | Sacrifices Gained | Prayers Lost |
 | ------ | ----------------- | ------------ |
 |1 Rival unit killed with initiative| +1 Sacrifice|-1 Prayers|
-|1 Elite unit killed with initiative| +2 Sacrifice|-2 Prayers|
+|1 [Elite unit](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units) killed with initiative| +2 Sacrifice|-2 Prayers|
 |1 [M. Beast](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts) killed with initiative| +2 Sacrifice|-2 Prayers|
 |1 Enemy [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production) destroyed| +1 Sacrifice| -1 Prayers|
 |1 [Encampment](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production) destroyed| +2 Sacrifice| -2 Prayers|
@@ -108,10 +108,10 @@ These are the actions that provide you with _Prayers_ although most of them make
 # Tech or Research Tree
 Researching is performed in the Fortress Building. <br>
 The Research Tree in Mythology Parade lets the player to research about:
-* Units - Red Nodes
+* [Units ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)- Red Nodes
 * [Buildings](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)- Blue Nodes
 * [Mythological Beasts ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts) - Yellow Nodes
-* Miracles or Disasters - Green Nodes
+* [Miracles or Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters) - Green Nodes
 <br>
 At the right top corner of each node is seen the estimated time to research each node.
 
@@ -143,7 +143,7 @@ Performing a miracle will increase your total [Prayers ](https://github.com/Misi
 |Striking Fear| Reduces the defenses of a rival's building to 20 for 2 mins | +1 Sacrifices| -1 Prayers |At least 60 Sacrifices | 
 |Blood Flow| Kill 5 random rival's units | +3 Sacrifices | -3 Prayers | At least 60 Sacrifices| 
 |There's Room!| Duplicates one of your [M. Beasts](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts)by choice| +1 Sacrifices|-1 Prayers |At least 60 Sacrifices | 
-|Cold Assassination| Kills a rival's elite troop by choice | +3 Sacrifices | -3 Prayers | At least 60 Sacrifices| 
+|Cold Assassination| Kills a rival's [Elite unit](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units) by choice | +3 Sacrifices | -3 Prayers | At least 60 Sacrifices| 
 |Animal Shelter| Kills a rival's [Mythological Beast ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts) by choice|+3 Sacrifices | -3 Prayers |At least 60 Sacrifices | 
 |Victory| Achieves the victory for the player's religion| - | - |At least 100 Prayers | 
 
@@ -168,10 +168,10 @@ If a religion's fortress is destroyed, the religion will retire and assume its l
 | [Monastery](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building |  200 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3 '|
 | [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building | 200 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 2:30 ' |
 | [Encampment](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building | 200 faith | 3:00 ' |
-| Tier 1 Miracles/Disasters| Miracle/Disaster| 300 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3:00 ' |
-| Tier 2 Miracles/Disasters| Miracle/Disaster| 400 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3:30 ' |
-| Tier 3 Miracles/Disasters| Miracle/Disaster| 500 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 4:00 ' |
-| Victory | Miracle/Disaster| 600 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 5:00 ' |
+| Tier 1 [Miracles/Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)| Miracle/Disaster| 300 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3:00 ' |
+| Tier 2 [Miracles/Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)| Miracle/Disaster| 400 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3:30 ' |
+| Tier 3 [Miracles/Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)| Miracle/Disaster| 500 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 4:00 ' |
+| Victory | [Miracles/Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)| 600 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 5:00 ' |
 
 <br>
 
@@ -181,8 +181,8 @@ The Monasteries are the buildings focused on lending a helping hand on the playe
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | 
 | ------------- | ------------- | ------------- | ------------- |
 | [Monk](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#religious-units)| Unit|  0 | 1:30 '|
-| Sacrifices| Resource | 40 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 2 ' |
-| Prayers | Resource | 40 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 2 ' |<br>
+| [Sacrifices](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#sacrifices)| Resource | 40 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 2 ' |
+| [Prayers](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#prayers)| Resource | 40 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 2 ' |<br>
 
 ### Temple Description
 A temple is the building in charge of producing religious-kind units.
@@ -232,7 +232,7 @@ The encampment is a building which principal use is producing and spawning units
 |<p align="center">Missionary</p>|![](https://d2mods.info/resources/infinitum/images/anims-dustmanmale-animated.gif)|<p align="center">80</p>|Is able to convert an enemy unit in one of the player's if the unit<br> is below 30% of its health. Can perform this action 2 times before retiring|
 
 ### Leveling System
-All units unless for the Elite ones and [Mythological Beasts ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts) have 3 levels, each unit can level up by killing a certain amount of enemy units or destroying X enemy buildings. <br><br>
+All units unless for the [Elite](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units) ones and [Mythological Beasts ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts) have 3 levels, each unit can level up by killing a certain amount of enemy units or destroying X enemy buildings. <br><br>
 Each level has a specific amount of XP to be filled. Once the XP for the current level is filled the player is able to promote a unit, upgrading its stats. <br>
 
 #### Gaining XP
