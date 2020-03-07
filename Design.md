@@ -240,6 +240,8 @@ Each level has a specific amount of XP to be filled. Once the XP for the current
 | ----- | ---------- |
 | Killing an enemy unit | +300xp |
 | Destroying an enemy building | +500xp | <br>
+| Converting an enemy unit | +300xp |
+| Converting an enemy building | +500xp | <br>
 
 #### Upgrading Units
 
