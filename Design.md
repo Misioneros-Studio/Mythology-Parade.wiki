@@ -55,8 +55,8 @@ When a player has a certain unit/s selected can indicate the destination of the 
 
 # Influence System
 In Mythology Parade each building has a religious influence percentage. <br>Each built building has its religious influence at 100% and also generates +10% of its religion influence every 5 seconds.
-<br> A player can interfeer with this influence generation using the unit _Cleric_ or the building _Temple_.
-| Temple | Cleric |
+<br> A player can interfeer with this influence generation using the unit [Cleric](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/_edit#religious-units) or the building [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production).
+| Temple | Cleric|
 |------- | ------ |
 |Decreases the influence gain of buildings in a 5 tiles radius by 10% every 5 seconds. If the same ammounts of temples are found in this radius, the effect is supressed | Cleric decreases the influence gain of a building by 5% every 5 seconds |
 ### Getting the influence to 0%
@@ -84,9 +84,9 @@ These are the actions that provide you with _Sacrifices_ although most of them m
 |1 Rival unit killed with initiative| +1 Sacrifice|-1 Prayers|
 |1 Elite unit killed with initiative| +2 Sacrifice|-2 Prayers|
 |1 M. Beast killed with initiative| +2 Sacrifice|-2 Prayers|
-|1 Enemy Temple destroyed| +1 Sacrifice|-1 Prayers|
-|1 Encampment destroyed| +2 Sacrifice|-2 Prayers|
-|Monasteries can perform sacrifices instead of generating monks| +1 Sacrifice|-0 Prayers|<br>
+|1 Enemy [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)destroyed| +1 Sacrifice| -1 Prayers|
+|1 [Encampment](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)destroyed| +2 Sacrifice| -2 Prayers|
+|[Monasteries](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production) can perform sacrifices instead of generating monks| +1 Sacrifice|-0 Prayers|<br>
 
 ## Prayers
 <img width="50" height="50" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/prayer.png">
@@ -99,9 +99,9 @@ These are the actions that provide you with _Prayers_ although most of them make
 | Action | Prayers Gained | Sacrifices Lost |
 | ------ | ----------------- | ------------ |
 |1 rival Unit converted| +2 Prayers|-1 Sacrifice|
-|1 rival Temple converted| +1 Prayers|-2 Sacrifice|
-|1 rival Encampment converted| +2 Prayers|-2 Sacrifice|
-|1 rival Monastery converted| +1 Prayers|-2 Sacrifice|
+|1 rival [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)converted| +1 Prayers| -2 Sacrifice|
+|1 rival [Encampment]( https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)converted| +2 Prayers| -2 Sacrifice|
+|1 rival [Monastery ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)converted| +1 Prayers|-2 Sacrifice|
 |1 rival M.Beast converted| +2 Prayers|-2 Sacrifice|
 |Monasteries can perform prayers instead of generating monks| +1 Prayers|-0 Sacrifice|
 
@@ -109,7 +109,7 @@ These are the actions that provide you with _Prayers_ although most of them make
 Researching is performed in the Fortress Building. <br>
 The Research Tree in Mythology Parade lets the player to research about:
 * Units - Red Nodes
-* Buildings - Blue Nodes
+* [Buildings](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)- Blue Nodes
 * Mythological Beasts - Yellow Nodes
 * Miracles or Disasters - Green Nodes
 <br>
@@ -125,12 +125,12 @@ Performing a miracle will increase your total Prayers and decrease your total Sa
 ## Miracles
 |MIRACLE| EFFECT | SACRIFICES | PRAYERS | REQUIRES |
 |-----|-----|-----|----- | ----- |
-|Cleric Enlightment| Increase your cleric's influence by 5% for 2 minutes |  -3 Sacrifices |+3 Prayers | At least 30 Prayers |
-|Borders Pressure| Increase your temple's influence by 5% for 3 minutes | -2 Sacrifices|+2 Prayers | At least 30 Prayers |
+|Cleric Enlightment| Increase your [Cleric's](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/_edit#religious-units)influence by 5% for 2 minutes |  -3 Sacrifices |+3 Prayers | At least 30 Prayers |
+|Borders Pressure| Increase your [temple's ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)influence by 5% for 3 minutes | -2 Sacrifices|+2 Prayers | At least 30 Prayers |
 |Beast Tame| Gains 1 charge for a missionary to be able to convert 1 rival M. Beast into your religion| -1 Sacrifices| +1 Prayers | At least 60 Prayers | 
 |Mass Conversion| Converts 5 random rival's units to your religion | -3 Sacrifices| +3 Prayers | At least 60 Prayers | 
-|Forced Traition| Converts a rival's temple by choice | -3 Sacrifices | +3 Prayers | At least 60 Prayers | 
-|Weakened Borders| Decreases rival's temple influence by 5% for 3 minutes| -1 Sacrifices|+1 Prayers | At least 60 Prayers | 
+|Forced Traition| Converts a rival's [temple ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)by choice | -3 Sacrifices | +3 Prayers | At least 60 Prayers | 
+|Weakened Borders| Decreases rival's [temple ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)influence by 5% for 3 minutes| -1 Sacrifices|+1 Prayers | At least 60 Prayers | 
 |Call To Arms| Converts a rival's encampment to your religion | -3 Sacrifices | +3 Prayers |At least 60 Prayers | 
 |Golden Expansion| Decreases all rival's buildings influence by 5% for 4 minutes|-3 Sacrifices | +3 Prayers |At least 60 Prayers | 
 |Victory| Achieves the victory for the player's religion| - | - |At least 100 Prayers | 
@@ -165,9 +165,9 @@ If a religion's fortress is destroyed, the religion will retire and assume its l
 ### Fortress Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | 
 | ------------- | ------------- | ------------- | ------------- |
-| Monastery | Building |  200 faith | 3 '|
-| Temple | Building | 200 faith | 2:30 ' |
-| Encampment | Building | 200 faith | 3:00 ' |
+| [Monastery](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building |  200 faith | 3 '|
+| [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building | 200 faith | 2:30 ' |
+| [Encampment](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building | 200 faith | 3:00 ' |
 | Tier 1 Miracles/Disasters| Miracle/Disaster| 300 faith | 3:00 ' |
 | Tier 2 Miracles/Disasters| Miracle/Disaster| 400 faith | 3:30 ' |
 | Tier 3 Miracles/Disasters| Miracle/Disaster| 500 faith | 4:00 ' |
@@ -181,8 +181,8 @@ The Monasteries are the buildings focused on lending a helping hand on the playe
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | 
 | ------------- | ------------- | ------------- | ------------- |
 | Monk | Unit|  0 | 1:30 '|
-| Chaotic pts| Resource | 40 faith | 2 ' |
-| Lawful pts| Resource | 40 faith | 2 ' |<br>
+| Sacrifices| Resource | 40 faith | 2 ' |
+| Prayers | Resource | 40 faith | 2 ' |<br>
 
 ### Temple Description
 A temple is the building in charge of producing religious-kind units.
@@ -192,9 +192,9 @@ _If two contrary religion's temples intersect its radius, the effect is lost_
 ### Temple Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | REQUIREMENTS |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| Cleric | Unit|  150 faith | 1:30 '| At least 10 lps|
-| Missionary | Unit | 150 faith | 1:30 ' | Unlocked at the tree|
-| Priest | Unit|  100 faith  | 1 ' | Unlocked at the tree |
+| [Cleric](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/_edit#religious-units)| Unit|  150 faith | 1:30 '| At least 10 lps|
+| [Missionary](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/_edit#religious-units)| Unit | 150 faith | 1:30 ' | Unlocked at the tree|
+| [Priest](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  100 faith  | 1 ' | Unlocked at the tree |
 
 
 ### Encampment Description
@@ -203,11 +203,11 @@ The encampment is a building which principal use is producing and spawning units
 ### Encampment Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | REQUIREMENTS |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| Footman| Unit |  150 faith | 1 '| None |
-| Explorer| Unit|  70 faith  | 1 ' | None |
-| Pikeman| Unit | 150 faith  | 1:30 ' | Unlocked at the tree|
-| Assassin| Unit|  100 faith  | 1:30 ' | At least 10 cps |
-| Elite troop| Unit|  170 faith  | 2 ' | Unlocked 3 neutral beasts |
+| [Footman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit |  150 faith | 1 '| None |
+| [Explorer](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  70 faith  | 1 ' | None |
+| [Pikeman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit | 150 faith  | 1:30 ' | Unlocked at the tree|
+| [Assassin](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  100 faith  | 1:30 ' | At least 10 cps |
+| [Elite troop ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  170 faith  | 2 ' | Unlocked 3 neutral beasts |
 
 
 <br>
@@ -223,7 +223,13 @@ The encampment is a building which principal use is producing and spawning units
 |<p align="center">Footman</p>| ![](https://d2mods.info/resources/infinitum/images/anims-barbarian1sword-animated.gif) <br> ![](https://d2mods.info/resources/infinitum/images/anims-upperclasstowniemale-animated.gif)  | <p align="center">20</p> | <p align="center">130</p> | <p align="center">1</p> | <p align="center">2</p> | A solid soldier ready to tank any enemy damage in the frontline |
 |<p align="center">Elite Troop</p>| ![](https://d2mods.info/resources/infinitum/images/anims-mercykiller-animated.gif) <br>![](https://d2mods.info/resources/infinitum/images/anims-godsmanguard-animated.gif)| <p align="center">25</p> | <p align="center">200</p> | <p align="center">1</p> | <p align="center">1</p> | This guy really sets the enemy's hearts in fear.<br> The perfect unit with no Weaknesses.
 
-<br>
+
+## Religious Units
+| UNIT NAME | SPRITE | HEALTH| EFFECT |
+| ------------- | ------------- | ------------- | ------------- |
+|<p align="center">Monk</p>|![](https://d2mods.info/resources/infinitum/images/anims-arundel-animated.gif)|<p align="center">1</p>|If wandering in a 3 tiles radius of a monastery,<br> it increases the total faith/second generation by 0,5|
+|<p align="center">Cleric</p>|![](https://d2mods.info/resources/infinitum/images/anims-reverendbrotherpoquelin-animated.gif)|<p align="center">100</p>|Influences a rival building by decreasing its<br> influence by 5% every 5 seconds|
+|<p align="center">Missionary</p>|![](https://d2mods.info/resources/infinitum/images/anims-dustmanmale-animated.gif)|<p align="center">80</p>|Is able to convert an enemy unit in one of the player's if the unit<br> is below 30% of its health. Can perform this action 2 times before retiring|
 
 ### Leveling System
 All units unless for the Elite ones and Mythological Beasts have 3 levels, each unit can level up by killing a certain amount of enemy units or destroying X enemy buildings. <br><br>
@@ -239,19 +245,12 @@ Each level has a specific amount of XP to be filled. Once the XP for the current
 
 | UNIT | LVL 1 | LVL 2 | LVL 3 |
 | ---- | ----- | ----- | ----- |
-| Footman | 3000xp <br> +10 HP | 6500xp  <br> +5 DMG | 9500xp  <br> +10 HP |
-| Pikeman | 3000xp  <br> +1 SPD | 6000xp  <br> +10 HP | 9500xp  <br> +5 DMG |
-| Assassin| 3500xp  <br>+5 DMG | 6500xp  <br> +10 HP | 9500xp  <br> +1 SPD |
-| Priest | 3000xp  <br> +10 HP | 6000xp  <br> +10 HP | 9500xp  <br> +5 DMG |
-| Cleric| 3000xp  <br> +2% Influence | 6000xp  <br> +2% Influence | - |
-| Missionary| 3000xp  <br> +10 HP  | 6000xp  <br> Can convert units below 35% HP | - |
-
-## Religious Units
-| UNIT NAME | SPRITE | HEALTH| EFFECT |
-| ------------- | ------------- | ------------- | ------------- |
-|<p align="center">Monk</p>|![](https://d2mods.info/resources/infinitum/images/anims-arundel-animated.gif)|<p align="center">1</p>|If wandering in a 3 tiles radius of a monastery,<br> it increases the total faith/second generation by 0,5|
-|<p align="center">Cleric</p>|![](https://d2mods.info/resources/infinitum/images/anims-reverendbrotherpoquelin-animated.gif)|<p align="center">100</p>|Influences a rival building by decreasing its<br> influence by 5% every 5 seconds|
-|<p align="center">Missionary</p>|![](https://d2mods.info/resources/infinitum/images/anims-dustmanmale-animated.gif)|<p align="center">80</p>|Is able to convert an enemy unit in one of the player's if the unit<br> is below 30% of its health. Can perform this action 2 times before retiring|
+| [Footman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| 3000xp <br> +10 HP | 6500xp  <br> +5 DMG | 9500xp  <br> +10 HP |
+| [Pikeman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| 3000xp  <br> +1 SPD | 6000xp  <br> +10 HP | 9500xp  <br> +5 DMG |
+| [Assassin](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| 3500xp  <br>+5 DMG | 6500xp  <br> +10 HP | 9500xp  <br> +1 SPD |
+| [Priest](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| 3000xp  <br> +10 HP | 6000xp  <br> +10 HP | 9500xp  <br> +5 DMG |
+| [Cleric](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/_edit#religious-units)| 3000xp  <br> +2% Influence | 6000xp  <br> +2% Influence | - |
+| [Missionary](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/_edit#religious-units)| 3000xp  <br> +10 HP  | 6000xp  <br> Can convert units below 35% HP | - |
 
 ## Greek Mythological Beasts
 | UNIT NAME | SPRITE | HEALTH| EFFECT |
@@ -261,7 +260,6 @@ Each level has a specific amount of XP to be filled. Once the XP for the current
 |<p align="center">Chimaera</p>|![](https://d2mods.info/resources/infinitum/images/anims-chimera-animated.gif)| <p align="center">100</p>|Raises all ally units health by 20 in a 3 tiles radius|
 |<p align="center">Harpy</p>|![](https://d2mods.info/resources/infinitum/images/anims-harpy-animated.gif)|<p align="center">30</p>|Increases all ally units damage by 5 in a 4 tiles radius|
 |<p align="center">Centaur</p>|![](https://d2mods.info/resources/infinitum/images/anims-bariaur-animated.gif)| <p align="center">60</p> |Reduces influence of enemy buildings in a 3 tiles radius|
-
 
 ## Nordic Mythological Beasts
 | UNIT NAME | SPRITE | HEALTH| EFFECT |
@@ -276,10 +274,10 @@ Each level has a specific amount of XP to be filled. Once the XP for the current
 Following, here is how will work the running of certain entities being engaged in combat <br>
 ### Effectiveness Chart
 First, it exists some kind of Rock-Paper-Scissors in a combat of a unit Vs another unit. In which: <br><br>
-Pikeman > **Footman** > Assassin <br>
-Footman > **Assassin** > Priest <br>
-Assassin > **Priest** > Pikeman <br>
-Priest > **Pikeman** > Footman <br>
+[Pikeman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)> **[Footman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)** > [Assassin](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units) <br>
+[Footman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units) > **[Assassin](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)** > [Priest](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)<br>
+[Assassin](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units) > **[Priest](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)** > [Pikeman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units) <br>
+[Priest](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units) > **[Pikeman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)** > [Footman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units) <br>
 
 Attacking a unity you are strong against will provide your unit with a x2 on Damage.<br><br>
 Attacking a unity you are weak against will penalize your unit with a /2 on Damage. <br><br>
@@ -316,11 +314,11 @@ Since we're not AI experts it rests to be seen which things are needed to change
 
 # Starting a Game
 At the beginning of the game, each religion starts with:
-* 1 Footman
-* 1 Explorer
-* 1 Fortress
-* 1 Temple
-* 1 Encampment
+* 1 [Footman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)
+* 1 [Explorer](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)
+* 1 [Fortress](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)
+* 1 [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)
+* 1 [Encampment](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)
 * 500 of faith
 * 0 Sacrifices
 * 0 Prayers
