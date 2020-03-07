@@ -149,7 +149,7 @@ When the playing is navigating through the map there will be different ambient t
 	-Exit game
 
 ## References
-For the audio in this prouject, including, music, FX and UI sounds, we will be using Online OpenSources such as:
+For the audio in this project, including, music, FX and UI sounds, we will be using Online OpenSources such as:
 
 ·https://opengameart.org/
 ·https://freesound.org/
