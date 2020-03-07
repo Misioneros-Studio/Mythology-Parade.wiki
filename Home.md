@@ -32,3 +32,4 @@ These are the 5 different sections in which we are going to structure our resear
 * [Design](https://github.com/Misioneros-Studio/Project2/wiki/Design)<br>
 * [General Analysis](https://github.com/Misioneros-Studio/Project2/wiki/General-Analysis) <br>
 * [UI](https://github.com/Misioneros-Studio/Project2/wiki/UI)<br>
+* [QA Plan](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/QA-Plan)
