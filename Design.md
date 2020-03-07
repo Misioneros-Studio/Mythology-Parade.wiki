@@ -9,6 +9,7 @@ In this section we are going to expose all the aspects we considered important i
 * [Miracles and Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)
 * [Buildings](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)
 * [Units](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)
+* [Mythological Beasts](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts)
 * [Combat System](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#combat-system)
 * [Artificial Intelligence](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#artificial-intelligence)
 * [Starting a Game](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#starting-a-game)
