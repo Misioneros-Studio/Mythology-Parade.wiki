@@ -1,4 +1,4 @@
-Now with a brief analysis of the specs of the games we have taken the art from.
+Now with a brief analysis of the specs of the games we have taken the art from: Baldur's Gate
 
 # Baldur's Gate
 We used Baldur's Gate NPCs sprites for our game.
