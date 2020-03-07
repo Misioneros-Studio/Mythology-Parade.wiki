@@ -6,10 +6,12 @@ In this section we are going to expose all the aspects we considered important i
 * [Influence System](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#influence-system)
 * [Currency System](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#currency-system)
 * [Research System](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#tech-or-research-tree)
-* [Narrative Structure](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#narrative-structure)
-* [Narrative Structure](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#narrative-structure)
-* [Narrative Structure](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#narrative-structure)
-* [Narrative Structure](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#narrative-structure)
+* [Miracles and Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters)
+* [Buildings](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)
+* [Units](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)
+* [Combat System](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#combat-system)
+* [Artificial Intelligence](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#artificial-intelligence)
+* [Starting a Game](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#starting-a-game)
 # Game Pillars
 To begin with these are the fundamental Game Pillars of Mythology Parade. 
 * Strategy
@@ -104,14 +106,18 @@ These are the actions that provide you with _Prayers_ although most of them make
 |Monasteries can perform prayers instead of generating monks| +1 Prayers|-0 Sacrifice|
 
 # Tech or Research Tree
-_Try using zoom on the Tech Tree to clearly see each node or click [here](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/research%20tree.png)_
+Researching is performed in the Fortress Building. <br>
 The Research Tree in Mythology Parade lets the player to research about:
 * Units - Red Nodes
 * Buildings - Blue Nodes
 * Mythological Beasts - Yellow Nodes
 * Miracles or Disasters - Green Nodes
+<br>
 At the right top corner of each node is seen the estimated time to research each node.
+
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/research%20tree.png) 
+
+_Try using zoom on the Tech Tree to clearly see each node or click [here](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/research%20tree.png)_
 
 # Miracles and Disasters
 Miracles and Disasters are unlockable actives on the _Research Tree_ which are produced on the Fortress. Depending of in which path they have been unlocked we will talk about _Miracles_ or _Disasters_<br>
