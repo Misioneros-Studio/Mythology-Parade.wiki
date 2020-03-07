@@ -32,7 +32,7 @@ The game will not have dynamic sound, since it is an RTS there will be transitio
 
 ## Technical and management parametres
 
-###Technology
+### Technology
 
 In our case since we’re not making the music,so we won’t be using any music production program ,the important thing is to use the same format and names. Format will be “.ogg” for the music and “.wav” FX.
 The name we will use is for music is music_situation.ogg, according to the situation the player is in. For example: music_BattleGreeks.ogg, music_OpenField.ogg.
@@ -59,5 +59,93 @@ We will not produce the audio and we will implement it directly to the code to c
 
 ## Design production Checklist
 
-### Personal Continuity/Quality:There will be one Audio director in the group. Working with the designers to implement correctly the audio in every part of the game, the code members to implement it in the code and the UI manager to get the correct audio sounds for the UI system
+### Personal Continuity/Quality:
+There will be one Audio director in the group. Working with the designers to implement correctly the audio in every part of the game, the code members to implement it in the code and the UI manager to get the correct audio sounds for the UI system
+
+### Technical Continuity/Quality:
+The audio manager will be responsible of making sure that all the audio is in the right format and the right name. Also will be responsible of checking if it works on the software the game will be played.
+
+### Overall testing: 
+The audio manager and the QA manager will be able to test the different parts of the game where the audio wants to be checked.
+
+### CPU performance testing:
+The audio Manager will be responsible of checking if the game performs worst because of the many audio files playing simultaneously, and will work along the Code manager to optimize the audio performance if necessary.
+
+### Limits testing:
+The sound system must be check continuously. Focus on if the player turns on and off the music. Check how many sounds can be played at the same time. And what happens if the sound is played by different sources simultaneously.
+
+### Relevancy:
+The audio manager will be responsible of the relevancy of the important areas to focus from a programming perspective, and decide if it’s important to work on the improvement of that area or not.
+
+### Technology limitations: 
+Audio manager is responsible to understand the project limitations, although the software limitations to work with the audio and cause the less performance issues.
+
+## 
+Music and effects, which and where:
+
+Navigation:When the playing is navigating through the map there will be different ambient tracks.
+	·Open field
+	·City
+		-Greek
+		-Catholic
+		-Viking
+	·Sea
+	·Approaching enemy zone
+Player actions:
+	·Obtaining resources
+	·Clicking to do some actions.
+	·Choosing buildings
+	·Choosing troops
+Effects:
+	·Constructing Buildings
+	·City sounds(Blacksmith, people talking…)
+	·Troops moving
+Battle:
+	·Going to battle
+	·Fighting different religions
+		-Battle Vikings
+		-Battle catholic
+		-Battle Greeks
+
+
+
+Troops:
+		·Combat
+			-Assassins
+			-Barbarian
+			-Spear soldier
+			-Melee greek
+			-Explorer
+			-Viking elite troop
+			-Greek elite troop
+		
+·Religious troops
+			-Cleric
+			-Monk
+			-Missionary
+			-Priest
+		·Greek
+			-Centaur
+			-Chimera
+			-Cyclop
+			-Harpy
+			-Minotaur
+		·Vikings
+			-Draught
+			-Fafnir
+			-Jotnar
+			-Mare
+			-Valkyrie
+		
+Obtaining points:
+	-Obtaining chaotic points
+	-Obtaining lawful points
+	-Prayers
+UI:
+	-Pause 
+	-Start button
+	-Interaction with menu buttons
+	-Exit game
+
+
 
