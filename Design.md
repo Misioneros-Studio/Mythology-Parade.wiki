@@ -149,6 +149,8 @@ Performing a miracle will increase your total [Prayers ](https://github.com/Misi
 |Victory| Achieves the victory for the player's religion| - | - |At least 100 Prayers | 
 
 # Buildings & Production 
+Buildings have the main goal of expanding your controlled zone on the map. <br>
+Every production is performed in the buildings, from units to [Miracles and Disasters](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#miracles-and-disasters).
 ## Buildings Basic Stats
 | BUILDING | SPRITE | DEFENSES | INFLUENCE | DAMAGE | MAXIMUM | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
@@ -217,6 +219,7 @@ The encampment is a building which principal use is producing and spawning units
 
 # Units
 ## Combat Units
+Combat Units are troops used by the players to attack or defend from the enemys. Each combat troop counts with 4 stats: Damage, Health, Range of Attack and Moving Speed.
 | UNIT NAME | SPRITE | DAMAGE | HEALTH | RANGE | SPEED | DESCRIPTION |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | 
 |<p align="center">Pikeman</p>| ![](https://d2mods.info/resources/infinitum/images/anims-amnishsoldier-animated.gif)  | <p align="center">25</p> | <p align="center">110</p> | <p align="center">1</p> | <p align="center">2</p> | A tough spear soldier very useful<br> for countering a solid front line | 
@@ -228,6 +231,7 @@ The encampment is a building which principal use is producing and spawning units
 
 
 ## Religious Units
+Religious Units are units which them main goal is to influence rivals units and buildings to become one of yours.
 | UNIT NAME | SPRITE | HEALTH| EFFECT |
 | ------------- | ------------- | ------------- | ------------- |
 |<p align="center">Monk</p>|![](https://d2mods.info/resources/infinitum/images/anims-arundel-animated.gif)|<p align="center">1</p>|If wandering in a 3 tiles radius of a monastery,<br> it increases the total [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)/second generation by 0,5|
