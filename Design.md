@@ -215,6 +215,7 @@ The encampment is a building which principal use is producing and spawning units
 | [Assassin](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  100 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 1:30 ' | At least 10 cps |
 | [Elite troop ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  170 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 2 ' | Unlocked 3 neutral [Mythological Beasts](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts)|
 <br>
+
 # Map
 
 # Units
