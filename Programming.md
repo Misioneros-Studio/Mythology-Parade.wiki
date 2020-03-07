@@ -12,8 +12,6 @@ Technical Design Document
 1. [Version list](#verslist) 
 1. [Build delivery method](#builds) 
 
-(Technical goals?)
-
 <a name="gamenegine"/>
 
 Choice of Game engine
@@ -42,23 +40,89 @@ The rules are the following:
 
 * No #pragma comment(lib, “xxxx.lib”) to link libraries,  libraries MUST be specified in the external dependencies fields in the project settings on Visual Studio.
 
+```cpp
+#pragma comment(lib, “xxxx.lib”) //NO
+```
+
 * No functions definitions on .h files, definitions MUST be on .cpp files.
+```cpp
+//.h
+void DoSomething();
 
-* The name associated with #DEFINE macros MUST be in capital letters and in case of any space, we’ll use a “_”. Ex: #DEFINE SOME_MACRO
+//.cpp
+void DoSomething()
+{
+  doSomething = !doSomething;
+}
+```
 
-* Function names MUST start with a capital letter and MUSTN`T contain ANY spaces or “_” in the function name. Ex: DoSomething();
+* The name associated with #DEFINE macros MUST be in capital letters and in case of any space, we’ll use a “_”.
+```cpp
+#DEFINE SOME_MACRO_NAME 5
+```
+
+* Function names MUST start with a capital letter and MUSTN`T contain ANY spaces or “_” in the function name.
+```cpp
+void DoSomething();
+```
 
 * If and IF statement only contains 1 line of code inside, this MUST be a line under the statement itself, we can`t define an if statement and the code inside it in the same line.
+```cpp
+//NO
+if(true)DoSomething();
+
+//YES
+if(true)
+{
+  DoSomething();
+}
+
+```
 
 * We MUST comment functions in the .h file, at least explain in a line what the function does and what the parameters are.
+```cpp
+//This thing does something 
+//bool state sets doSomething state
+void DoSomething(bool state);
+```
 
 * The names of functions parameters MUST clearly state what they are.
+```cpp
+//NO
+void Test350984023ModeOf();
 
-* The names of variables MUST start with a lower case letter and we MUST ignore any spaces, spaces will be omitted and variables wil be named like this. Ex: someVariable
+//Yes
+void MovePlayerTo(iPoint position);
+```
+
+* The names of variables MUST start with a lower case letter and we MUST ignore any spaces, spaces will be omitted and variables wil be named like this.
+```cpp
+int someVariable;
+```
 
 * Variables MUST be identified with a clear/related name and/or a comment.
+```cpp
+//No
+int test;
+
+//Yes
+int someVariable;
+```
 
 * When declaring a class, the code inside must follow this rules, constructor and destructor declarations, variable declarations, function declarations.
+```cpp
+public class SomeClass
+{
+
+ SomeClass();
+ ~SomeClass();
+
+ int someVariable;
+
+ void Functions();
+
+};
+```
 
 Platform
 ------
@@ -104,7 +168,14 @@ The team will work with a feature branching development system:
   <img src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/TDD/branch_workflow.png">
 </p>
 
-In this branch workflow, all the features and implementations are made externaly of the main branch and are only integrated when they are complete.
+In this branch workflow, we have 3 branches, all the features and implementations are made externaly of the main branch and are only integrated when they are complete. 
+
+Merge with master branch will only happen when a 0.X milestone is reached, and a new release will be made every time there is a new feature implemented.
+
+Every time we want to develop a new feature, we'll create a new branch and work on that, when the feature is implemented, we'll merge with the development branch and make a release. We can't merge if the code with the new feature is not properly working.
+
+When we got all the features of a milestone implemented in development, we'll merge to master and make a new release of 0.X.
+
 
 <a name="snhnd"/>
 
@@ -219,3 +290,7 @@ Version list
 
 Build delivery method
 ------
+
+We'll make a release every time a new feature is properly implemented and fully working. Merge with development branch will only happen when a new feature worked, every merge with development branch will be a new release, and every merge with master branch will happen when a new milestone or pack of features is implemented.
+
+To make the builds we'll start with manually building, but we'll move to CMake or AppVeyor really fast.
