@@ -1,3 +1,6 @@
+In this section we are going to expose all the aspects we considered important in order to design the game correctly. Here's the Index:
+* [https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#game-pillars](Game Pillars)
+* 
 # Game Pillars
 To begin with these are the fundamental Game Pillars of Mythology Parade. 
 * Strategy
@@ -8,8 +11,6 @@ To begin with these are the fundamental Game Pillars of Mythology Parade.
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Game_Pillars.png)<br>
 _Try using zoom to clearly see each node or click [here](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Game_Pillars.png)_
 
-# VICTORY CONDITION
-# ARTIFICIAL INTELLIGENCE
 # Narrative Structure
 ## Player Contextualization:
 “It is said that only the ones who step harder are able to leave his footprints on the history’s path. Your moment of choosing has arrived: Will you let be stepped on by other faith’s believers? Will you take the initiative to avoid it seeking peace and understanding or you will be merciless to anyone who differs from your beliefs?”<br><br>
@@ -41,7 +42,6 @@ If the player holds pressed the right-click of the mouse and drags it will be ab
 ### Units Orders
 When a player has a certain unit/s selected can indicate the destination of the unit/s by clicking in a certain point/building/unit of the map after putting the cursor on top of it.
 
-
 # Influence System
 In Mythology Parade each building has a religious influence percentage. <br>Each built building has its religious influence at 100% and also generates +10% of its religion influence every 5 seconds.
 <br> A player can interfeer with this influence generation using the unit _Cleric_ or the building _Temple_.
@@ -51,35 +51,6 @@ In Mythology Parade each building has a religious influence percentage. <br>Each
 ### Getting the influence to 0%
 When a building gets its own religion influence to 0% is automatically converted to the religion who supressed the influence, being automatically added to the buildings that one player possess.
 
-# Miracles and Disasters
-Miracles and Disasters are unlockable actives on the _Research Tree_ which are produced on the Fortress. Depending of in which path they have been unlocked we will talk about _Miracles_ or _Disasters_<br>
-Performing a miracle will increase your total Prayers and decrease your total Sacrifices while performing a Disaster will increase your total sacrifices and decrease your total prayers.
-## Miracles
-|MIRACLE| EFFECT | SACRIFICES | PRAYERS | REQUIRES |
-|-----|-----|-----|----- | ----- |
-|Cleric Enlightment| Increase your cleric's influence by 5% for 2 minutes |  -3 Sacrifices |+3 Prayers | At least 30 Prayers |
-|Borders Pressure| Increase your temple's influence by 5% for 3 minutes | -2 Sacrifices|+2 Prayers | At least 30 Prayers |
-|Beast Tame| Gains 1 charge for a missionary to be able to convert 1 rival M. Beast into your religion| -1 Sacrifices| +1 Prayers | At least 60 Prayers | 
-|Mass Conversion| Converts 5 random rival's units to your religion | -3 Sacrifices| +3 Prayers | At least 60 Prayers | 
-|Forced Traition| Converts a rival's temple by choice | -3 Sacrifices | +3 Prayers | At least 60 Prayers | 
-|Weakened Borders| Decreases rival's temple influence by 5% for 3 minutes| -1 Sacrifices|+1 Prayers | At least 60 Prayers | 
-|Call To Arms| Converts a rival's encampment to your religion | -3 Sacrifices | +3 Prayers |At least 60 Prayers | 
-|Golden Expansion| Decreases all rival's buildings influence by 5% for 4 minutes|-3 Sacrifices | +3 Prayers |At least 60 Prayers | 
-
-## Disasters
-|DISASTER | EFFECT | SACRIFICES | PRAYERS | REQUIRES |
-|-----|-----|-----|----- | ----- |
-|Military Pressure| Decreases rival's buildings defenses by 10 |  +3 Sacrifices | -3 Prayers |At least 30 Sacrifices |
-|Troops Inspiration| Increases all your troops damage by 2 | +2 Sacrifices|  -2 Prayers | At least 30 Sacrifices|
-|Holy Meteor| One random rival's building gets destroyed| +3 Sacrifices| -3 Prayers |At least 60 Sacrifices | 
-|Striking Fear| Reduces the defenses of a rival's building to 20 for 2 mins | +1 Sacrifices| -1 Prayers |At least 60 Sacrifices | 
-|Blood Flow| Kill 5 random rival's units | +3 Sacrifices | -3 Prayers | At least 60 Sacrifices| 
-|There's Room!| Duplicates one of your beasts by choice| +1 Sacrifices|-1 Prayers |At least 60 Sacrifices | 
-|Cold Assassination| Kills a rival's elite troop by choice | +3 Sacrifices | -3 Prayers | At least 60 Sacrifices| 
-|Animal Shelter| Kills a rival's Mythological Beast by choice|+3 Sacrifices | -3 Prayers |At least 60 Sacrifices | 
-# Game Start
-
-# 
 # Currency System
 There exist 3 kinds of currencies in our game being: **Faith**, **Prayers** and **Sacrifices**. 
 ## Faith
@@ -125,7 +96,41 @@ These are the actions that provide you with _Prayers_ although most of them make
 
 # Tech or Research Tree
 _Try using zoom on the Tech Tree to clearly see each node or click [here](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/research%20tree.png)_
+The Research Tree in Mythology Parade lets the player to research about:
+* Units - Red Nodes
+* Buildings - Blue Nodes
+* Mythological Beasts - Yellow Nodes
+* Miracles or Disasters - Green Nodes
+At the right top corner of each node is seen the estimated time to research each node.
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/research%20tree.png) 
+
+# Miracles and Disasters
+Miracles and Disasters are unlockable actives on the _Research Tree_ which are produced on the Fortress. Depending of in which path they have been unlocked we will talk about _Miracles_ or _Disasters_<br>
+Performing a miracle will increase your total Prayers and decrease your total Sacrifices while performing a Disaster will increase your total sacrifices and decrease your total prayers.
+## Miracles
+|MIRACLE| EFFECT | SACRIFICES | PRAYERS | REQUIRES |
+|-----|-----|-----|----- | ----- |
+|Cleric Enlightment| Increase your cleric's influence by 5% for 2 minutes |  -3 Sacrifices |+3 Prayers | At least 30 Prayers |
+|Borders Pressure| Increase your temple's influence by 5% for 3 minutes | -2 Sacrifices|+2 Prayers | At least 30 Prayers |
+|Beast Tame| Gains 1 charge for a missionary to be able to convert 1 rival M. Beast into your religion| -1 Sacrifices| +1 Prayers | At least 60 Prayers | 
+|Mass Conversion| Converts 5 random rival's units to your religion | -3 Sacrifices| +3 Prayers | At least 60 Prayers | 
+|Forced Traition| Converts a rival's temple by choice | -3 Sacrifices | +3 Prayers | At least 60 Prayers | 
+|Weakened Borders| Decreases rival's temple influence by 5% for 3 minutes| -1 Sacrifices|+1 Prayers | At least 60 Prayers | 
+|Call To Arms| Converts a rival's encampment to your religion | -3 Sacrifices | +3 Prayers |At least 60 Prayers | 
+|Golden Expansion| Decreases all rival's buildings influence by 5% for 4 minutes|-3 Sacrifices | +3 Prayers |At least 60 Prayers | 
+|Victory| Achieves the victory for the player's religion| - | - |At least 100 Prayers | 
+## Disasters
+|DISASTER | EFFECT | SACRIFICES | PRAYERS | REQUIRES |
+|-----|-----|-----|----- | ----- |
+|Military Pressure| Decreases rival's buildings defenses by 10 |  +3 Sacrifices | -3 Prayers |At least 30 Sacrifices |
+|Troops Inspiration| Increases all your troops damage by 2 | +2 Sacrifices|  -2 Prayers | At least 30 Sacrifices|
+|Holy Meteor| One random rival's building gets destroyed| +3 Sacrifices| -3 Prayers |At least 60 Sacrifices | 
+|Striking Fear| Reduces the defenses of a rival's building to 20 for 2 mins | +1 Sacrifices| -1 Prayers |At least 60 Sacrifices | 
+|Blood Flow| Kill 5 random rival's units | +3 Sacrifices | -3 Prayers | At least 60 Sacrifices| 
+|There's Room!| Duplicates one of your beasts by choice| +1 Sacrifices|-1 Prayers |At least 60 Sacrifices | 
+|Cold Assassination| Kills a rival's elite troop by choice | +3 Sacrifices | -3 Prayers | At least 60 Sacrifices| 
+|Animal Shelter| Kills a rival's Mythological Beast by choice|+3 Sacrifices | -3 Prayers |At least 60 Sacrifices | 
+|Victory| Achieves the victory for the player's religion| - | - |At least 100 Prayers | 
 
 # Buildings & Production 
 ## Buildings Basic Stats
@@ -139,7 +144,7 @@ _Try using zoom on the Tech Tree to clearly see each node or click [here](https:
 ## Buildings production & Description
 
 ### Fortress Description
-The Fortress is the last back-line of your religion. From here you will be researching new paths for your religion and producing buildings to expand your influence or your military-hand.<br>
+The Fortress is the last back-line of your religion. From here you will be researching new paths for your religion on the Research Tree and producing buildings to expand your influence or your military-hand. Putting it easy, this building can research and produce at the same time.<br>
 
 If a religion's fortress is destroyed, the religion will retire and assume its loss.
 ### Fortress Production
@@ -147,7 +152,13 @@ If a religion's fortress is destroyed, the religion will retire and assume its l
 | ------------- | ------------- | ------------- | ------------- |
 | Monastery | Building |  200 faith | 3 '|
 | Temple | Building | 200 faith | 2:30 ' |
-| Encampment | Building | 200 faith | 3:20 ' |<br>
+| Encampment | Building | 200 faith | 3:00 ' |
+| Tier 1 Miracles/Disasters| Miracle/Disaster| 300 faith | 3:00 ' |
+| Tier 2 Miracles/Disasters| Miracle/Disaster| 400 faith | 3:30 ' |
+| Tier 3 Miracles/Disasters| Miracle/Disaster| 500 faith | 4:00 ' |
+| Victory | Miracle/Disaster| 600 faith | 5:00 ' |
+
+<br>
 
 ### Monastery Description
 The Monasteries are the buildings focused on lending a helping hand on the player with his resources-gaining and also exchanging between his different currencies.
@@ -280,4 +291,21 @@ Since Mythological beasts are unable to damage other units and are only radius-p
 <p align="center">
   <img width="310" height="440" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/beast_combat.PNG">
 
+# ARTIFICIAL INTELLIGENCE
+When it comes to AI, in Mythology Parade, it will be chosen a random path to which the AI must stick to and try to research the whole path. From there, each time the AI has the necessary resources to produce something it will produce it. <br> <br>
+Since we're not AI experts it rests to be seen which things are needed to change about this in the future.
+## Combat AI
+<p align="center">
+  <img width="580" height="440" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/Combat%20AI.PNG">
+</p>
 
+# Starting a Game
+At the beginning of the game, each religion starts with:
+* 1 Footman
+* 1 Explorer
+* 1 Fortress
+* 1 Temple
+* 1 Encampment
+* 500 of faith
+* 0 Sacrifices
+* 0 Prayers
