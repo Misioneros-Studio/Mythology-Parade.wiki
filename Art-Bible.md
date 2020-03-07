@@ -1,6 +1,8 @@
 # Art Style
 The base of the project is to get the art from free sources we find online and modify it to make the game look the way we want and in our style. The style we have tried is to  add a watercolor brush-stroke, because that way the art gets a more unique style and with Photoshop can be done really quickly. So, the three programs that we are going to use for this project to work on the art are  Photoshop, previously mentioned, Procreate to draw some unusual things(for example some UI elements) and finally Tiled to build everything
 
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Art/Conversi%C3%B3n.png)
+
 The aspect ratio of the screen was a subject to look up, because we were thinking between making it 16:9 or 4:3. The second one was on point because we wanted an old game aesthetic for our project, because 4:3 was used formerly.But, we ended up choosing 16:9 because that way could help us adding UI elements freely without intervene in the field of view(since we need to put a minimap and other options.
 
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Art/Aspect%20Ratio.png)
@@ -40,7 +42,7 @@ On the buildings that will be on the map, the main one will be the "Main City", 
 
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Art/Buildings%20Table.png)
 
-You can see the Buildings Spritesheet [here](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Art/Buildings/Buildings.png). More information in the [design section](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design).
+You can see the Buildings Spritesheet [here](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Art/Buildings/Buildings.png). More information in the [design section](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings-basic-stats).
 
 # Level of Detail
 About the level of detail, we will focus on add detain in troops and buildings so we can distinguish everything more easily from the elements of the map(mountains, rivers…) because they have more detail, the terrain elements have basic colors and there is no need to draw the user attentions with these tiles.
