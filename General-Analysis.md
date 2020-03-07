@@ -1,4 +1,4 @@
-Now with a brief analysis of the specs of the games we have taken the art from: Baldur's Gate
+Now with a brief analysis of the specs of the games we have taken the art from: [Baldur's Gate](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/General-Analysis#baldurs-gate) and [Age Of Empires II](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/General-Analysis#age-of-empires-ii)
 
 # Baldur's Gate
 We used Baldur's Gate NPCs sprites for our game.
