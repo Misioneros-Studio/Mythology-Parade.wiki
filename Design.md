@@ -38,6 +38,13 @@ This battle takes place in an a-temporal scenario in which the most devotee indi
 In this inter-generational frame each religion will chose its own strategy to extend its influence amongst the rival religions, with the aim of converting its believers to its own in order of becoming an spiritual revelation to the whole mankind in the actual temporal plane.
 
 # Controls
+Now with some game features and controls. <br>
+### Isometric Tile Based
+The game will be an isometric tile-based game, meaning that units will move between tiles and buildings will be built in certain tiles.
+
+### Fog Of War
+There will be fog of war, this gameplay feature will avoid the player from seeing what’s happening in certain tiles of the map that are too far from the player’s units/building view range. 
+The fog of war will disappear when a unit gets near of it, releasing the view from the near tiles of the unit. The same effect will happen with buildings.
 
 ### Units Selection
 Using the left-click of the mouse the player will be able of selecting the desired unit after putting the cursor on top of it.<br><br>
@@ -54,13 +61,6 @@ If the player holds pressed the right-click of the mouse and drags it will be ab
 
 ### Units Orders
 When a player has a certain unit/s selected can indicate the destination of the unit/s by clicking in a certain point/building/unit of the [map](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#map) after putting the cursor on top of it.
-
-### Isometric Tile Based
-The game will be an isometric tile-based game, meaning that units will move between tiles and buildings will be built in certain tiles.
-
-### Fog Of War
-There will be fog of war, this gameplay feature will avoid the player from seeing what’s happening in certain tiles of the map that are too far from the player’s units/building view range. 
-The fog of war will disappear when a unit gets near of it, releasing the view from the near tiles of the unit. The same effect will happen with buildings.
 
 # Influence System
 In Mythology Parade each building has a religious influence percentage. <br>Each built building has its religious influence at 100% and also generates +10% of its religion influence every 5 seconds.
