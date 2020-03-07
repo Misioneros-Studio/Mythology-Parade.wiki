@@ -1,6 +1,10 @@
-In this section we are going to expose all the aspects we considered important in order to design the game correctly. Here's the Index:
-* [https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#game-pillars](Game Pillars)
-* 
+In this section we are going to expose all the aspects we considered important in order to design the game correctly. Here's the Index:<br>
+
+* [Game Pillars](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#game-pillars)
+* [Narrative Structure](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#narrative-structure)
+* [Narrative Structure](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#narrative-structure)
+* [Narrative Structure](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#narrative-structure)
+* [Narrative Structure](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#narrative-structure)
 # Game Pillars
 To begin with these are the fundamental Game Pillars of Mythology Parade. 
 * Strategy
