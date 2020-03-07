@@ -64,6 +64,74 @@ The Bug Report will ensure all bugs are well descriptive and avoid chaos at the 
 
 This bug report is explained in the following section: Bug properties and workflow.
 
-## MILESTONE DELIVERY PROTOCOL
+## Milestone delivery protocol
 Once a determined task is completed the developer will must inform of it via the TESTING board in HacknPlan, there it will be needed the requirements established by the QA team and each leads of other areas to be approved.
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/QA%20Plan/HackNPlan.PNG)
+### Design task requirements
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/QA%20Plan/Grid1.PNG)
+### Art task requirements
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/QA%20Plan/Grid2.PNG)
+### Code Requirements
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/QA%20Plan/Grid3.PNG)
+### UI requirements
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/QA%20Plan/Grid3.PNG)
+
+## Alpha and Beta testing
+
+* ### Alpha:
+This will be the first full interactable and playable experience of the game, it will contain new features that will be tested. 
+
+The core module/mechanic is somewhat usable. A rudimentary basis that can be used only via command line or scripts. Important: the features implemented in the Alpha won’t be locked-up, they will be predisposed to possibles changes in future.
+The Alpha should have the necessary assets to make playable the game, it doesn’t need aesthetics props or assets that doesn't have functionalities involved.
+
+During the Alpha release it will be submitted to an internal process of testing, members of the group will be who play and test the game to find dysfunctional functionalities, bugs or possibles errors. This members will try catch majority of the problems by putting the software through all scenarios they can make and try any combination of inputs to coax the software into an error. If a feature fails alpha testing, changes are done and it repeats the tests until the feature passes.
+
+* ### Beta:
+Main features and functionalities will be locked down. All elements, assets, props and functionalities are working and will be tested in the Beta.
+
+This process will mainly consist in a broken game: the game at the polished version with all mechanics and dynamics implemented to approach all types of bugs and dysfunctionalities.In beta testing, the task is more of polishing the program so that it works nicely for everyone rather than ensuring that it actually works. Problems are then patched prior to the release of the final version of the software.
+
+The public of the game will get to play the game and it will be submitted to a stress testing process. The QA department will take control in the possible differents techniques of testing with possible target users.
+
+## Bug properties and workflow
+This will be the document that contains the process to determine and inform about a bug or error in the development of the game.
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/QA%20Plan/BugReport.PNG)
+
+## Software used in Mythology parade
+The software the team needs heavily depends on their role in the team, the software will be structured as following:
+### Code:
+* Visual Studio
+* Draw.io
+
+
+### Art:
+* Photoshop
+* Procreate
+* Tiled
+* Adobe Illustrator
+* Audacity
+
+
+
+### QA:
+* Google Docs
+* Visual Studio
+
+
+### UI:
+* Photoshop
+* Draw.io
+* Adobe Illustrator
+
+
+
+### Management:
+* HacknPlan
+* Slack
+* Google Calendar
+
+### Design:
+* Google Docs
+* Photoshop
+
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/QA%20Plan/Programs.PNG)
