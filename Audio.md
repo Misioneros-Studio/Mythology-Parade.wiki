@@ -148,5 +148,17 @@ When the playing is navigating through the map there will be different ambient t
 	-Interaction with menu buttons
 	-Exit game
 
+## References
+For the audio in this prouject, including, music, FX and UI sounds, we will be using Online OpenSources such as:
 
+·https://opengameart.org/
+·https://freesound.org/
+·https://www.noiseforfun.com/
+·https://incompetech.com/music/
+·http://raisedbeaches.com/octave/
+·https://www.playonloop.com/
+·http://www.bensound.com/
+·http://www.freesfx.co.uk/
 
+If needed we can create our own sounds using an OpenSource program that allows you to create your own samples:
+·http://www.bfxr.net/
