@@ -84,8 +84,8 @@ These are the actions that provide you with _Sacrifices_ although most of them m
 |1 Rival unit killed with initiative| +1 Sacrifice|-1 Prayers|
 |1 Elite unit killed with initiative| +2 Sacrifice|-2 Prayers|
 |1 [M. Beast](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts) killed with initiative| +2 Sacrifice|-2 Prayers|
-|1 Enemy [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)destroyed| +1 Sacrifice| -1 Prayers|
-|1 [Encampment](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)destroyed| +2 Sacrifice| -2 Prayers|
+|1 Enemy [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production) destroyed| +1 Sacrifice| -1 Prayers|
+|1 [Encampment](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production) destroyed| +2 Sacrifice| -2 Prayers|
 |[Monasteries](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production) can perform sacrifices instead of generating [monks](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#religious-units)| +1 Sacrifice|-0 Prayers|<br>
 
 ## Prayers
