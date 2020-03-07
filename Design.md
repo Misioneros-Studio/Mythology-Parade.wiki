@@ -72,7 +72,7 @@ This currency is the one used to produce units and buildings. It works like the 
  ### Obtaining Faith
 Faith is generated every second for each player starting with a rate of: +2 faith/s. This rate can be improved by producting [monks ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#religious-units)on a [Monastery ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)as it's explained [here](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#monastery-description).
 
-## Sacrfices
+## Sacrifices
   <img width="50" height="50" src="https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/sacrifice.png">
 
 _Sacrifices_ are the points needed for the player to product certain unlocked nodes on the "Tech Tree" [LINK] on the "Chaotic Path". There are stablished margins that force the player to have an X amount of _Sacrifices_ in order to start producing certain stuff. See here" [LINK]
@@ -121,7 +121,7 @@ _Try using zoom on the Tech Tree to clearly see each node or click [here](https:
 
 # Miracles and Disasters
 Miracles and Disasters are unlockable actives on the _Research Tree_ which are produced on the Fortress. Depending of in which path they have been unlocked we will talk about _Miracles_ or _Disasters_<br>
-Performing a miracle will increase your total Prayers and decrease your total Sacrifices while performing a Disaster will increase your total sacrifices and decrease your total prayers.
+Performing a miracle will increase your total [Prayers ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#prayers)and decrease your total [Sacrifices ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#sacrfices)while performing a Disaster will increase your total [Sacrifices](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#sacrfices)and decrease your total [Prayers](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#prayers).
 ## Miracles
 |MIRACLE| EFFECT | SACRIFICES | PRAYERS | REQUIRES |
 |-----|-----|-----|----- | ----- |
@@ -165,13 +165,13 @@ If a religion's fortress is destroyed, the religion will retire and assume its l
 ### Fortress Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | 
 | ------------- | ------------- | ------------- | ------------- |
-| [Monastery](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building |  200 faith | 3 '|
-| [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building | 200 faith | 2:30 ' |
+| [Monastery](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building |  200 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3 '|
+| [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building | 200 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 2:30 ' |
 | [Encampment](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)| Building | 200 faith | 3:00 ' |
-| Tier 1 Miracles/Disasters| Miracle/Disaster| 300 faith | 3:00 ' |
-| Tier 2 Miracles/Disasters| Miracle/Disaster| 400 faith | 3:30 ' |
-| Tier 3 Miracles/Disasters| Miracle/Disaster| 500 faith | 4:00 ' |
-| Victory | Miracle/Disaster| 600 faith | 5:00 ' |
+| Tier 1 Miracles/Disasters| Miracle/Disaster| 300 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3:00 ' |
+| Tier 2 Miracles/Disasters| Miracle/Disaster| 400 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 3:30 ' |
+| Tier 3 Miracles/Disasters| Miracle/Disaster| 500 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 4:00 ' |
+| Victory | Miracle/Disaster| 600 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 5:00 ' |
 
 <br>
 
@@ -181,8 +181,8 @@ The Monasteries are the buildings focused on lending a helping hand on the playe
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | 
 | ------------- | ------------- | ------------- | ------------- |
 | [Monk](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#religious-units)| Unit|  0 | 1:30 '|
-| Sacrifices| Resource | 40 faith | 2 ' |
-| Prayers | Resource | 40 faith | 2 ' |<br>
+| Sacrifices| Resource | 40 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 2 ' |
+| Prayers | Resource | 40 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 2 ' |<br>
 
 ### Temple Description
 A temple is the building in charge of producing religious-kind units.
@@ -192,9 +192,9 @@ _If two contrary religion's temples intersect its radius, the effect is lost_
 ### Temple Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | REQUIREMENTS |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| [Cleric](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/#religious-units)| Unit|  150 faith | 1:30 '| At least 10 lps|
-| [Missionary](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/#religious-units)| Unit | 150 faith | 1:30 ' | Unlocked at the tree|
-| [Priest](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  100 faith  | 1 ' | Unlocked at the tree |
+| [Cleric](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/#religious-units)| Unit|  150 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 1:30 '| At least 10 lps|
+| [Missionary](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design/#religious-units)| Unit | 150 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 1:30 ' | Unlocked at the tree|
+| [Priest](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  100 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 1 ' | Unlocked at the tree |
 
 
 ### Encampment Description
@@ -203,11 +203,11 @@ The encampment is a building which principal use is producing and spawning units
 ### Encampment Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | REQUIREMENTS |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| [Footman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit |  150 faith | 1 '| None |
-| [Explorer](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  70 faith  | 1 ' | None |
-| [Pikeman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit | 150 faith  | 1:30 ' | Unlocked at the tree|
-| [Assassin](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  100 faith  | 1:30 ' | At least 10 cps |
-| [Elite troop ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  170 faith  | 2 ' | Unlocked 3 neutral [Mythological Beasts](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts)|
+| [Footman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit |  150 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 1 '| None |
+| [Explorer](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  70 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 1 ' | None |
+| [Pikeman](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit | 150 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 1:30 ' | Unlocked at the tree|
+| [Assassin](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  100 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 1:30 ' | At least 10 cps |
+| [Elite troop ](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#units)| Unit|  170 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 2 ' | Unlocked 3 neutral [Mythological Beasts](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#greek-mythological-beasts)|
 
 
 <br>
@@ -227,7 +227,7 @@ The encampment is a building which principal use is producing and spawning units
 ## Religious Units
 | UNIT NAME | SPRITE | HEALTH| EFFECT |
 | ------------- | ------------- | ------------- | ------------- |
-|<p align="center">Monk</p>|![](https://d2mods.info/resources/infinitum/images/anims-arundel-animated.gif)|<p align="center">1</p>|If wandering in a 3 tiles radius of a monastery,<br> it increases the total faith/second generation by 0,5|
+|<p align="center">Monk</p>|![](https://d2mods.info/resources/infinitum/images/anims-arundel-animated.gif)|<p align="center">1</p>|If wandering in a 3 tiles radius of a monastery,<br> it increases the total [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)/second generation by 0,5|
 |<p align="center">Cleric</p>|![](https://d2mods.info/resources/infinitum/images/anims-reverendbrotherpoquelin-animated.gif)|<p align="center">100</p>|Influences a rival building by decreasing its<br> influence by 5% every 5 seconds|
 |<p align="center">Missionary</p>|![](https://d2mods.info/resources/infinitum/images/anims-dustmanmale-animated.gif)|<p align="center">80</p>|Is able to convert an enemy unit in one of the player's if the unit<br> is below 30% of its health. Can perform this action 2 times before retiring|
 
@@ -319,6 +319,6 @@ At the beginning of the game, each religion starts with:
 * 1 [Fortress](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)
 * 1 [Temple](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)
 * 1 [Encampment](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#buildings--production)
-* 500 of faith
-* 0 Sacrifices
-* 0 Prayers
+* 500 of [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)
+* 0 [Sacrifices](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#sacrifices)
+* 0 [Prayers](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#prayers)
