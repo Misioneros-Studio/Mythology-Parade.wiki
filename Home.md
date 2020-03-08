@@ -35,6 +35,7 @@ These are the 7 different sections in which we are going to structure our resear
 * [QA](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/QA)
 * [Technical Design Document](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Technical-Design-Document)
 * [UI](https://github.com/Misioneros-Studio/Project2/wiki/UI)<br>
+<br><br><br><br>
 
 ***
 
