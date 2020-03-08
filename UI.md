@@ -9,17 +9,22 @@
 In this image we have the flow diagram of the game, that shows all the UI layouts of the different screens appearing in the game (most of them menus). As shown in the image, when the player starts the game, it is shown a menu with different menus that prompt messages or take to a new screen. After starting a new game, the player is shown with the HUD (explained later in the next section with other screen's layouts) and if the key "Esc" is pressed, a menu will be shown with a lot of buttons (mostly all of them, after being pressed, show a confirmation message). When the player wins or loses the game (or surrenders) a message will appear indicating that the game is over and whether the player has won or lost the game, then the player will be taken to the first menu, where the cycle will be repeated. 
 
 ## Layouts explained
+Now, the layouts of some screens will be explained in order to be easier to understand (however, all the menus won't appear because are self-explanatory):
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/UI/in%20game.png)
 
 
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/UI/credits.png)
 
+This image shows the credits' layout where the player can see who has done the game. This window is divided in eight columns (each one for a member of the team), four in the upper section of the window and four in the bottom part. In each column there is the name of the member, a picture of him, the role/s that has been tasked (such as leader or lead designer) and a link (probably in the form of github's logo) that will redirect to the member's github. Finally, there is a button that will close the window (the one with the word "close").
 
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/UI/in%20game%20tree.png)
 
+This image shows the tech tree's layout where the player can see the different options to research. Here, the player will be able to click the unit, building or miracle/disaster in order to research it for use it later in the game. Also, there is a button that will close the window (the one with the word "close").
 
 
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/UI/tutorial.png)
+
+This image shows the tutorial' layout where the player can see how to play the game. Even though the tutorial is not defined at all, it is most probable that will consist of a text explaining how to play the game with some images that will help understanding the text. Finally, there is a button that will close the window (the one with the word "close").
 ## Art point of view of UI
 Even though there are some sprites ready to be used in the making of the game (see the next section), because most elements of the UI are static and of a small dimensions, this team has decided to create some of the elements of the UI of this game. However, in order to do it, the team needs some visual referents to help them maintain the same art style throughout the game. Because the game is about greek and nordic mythology, the style is decided to be of old European civilizations (like the Greeks, Vikings or Romans). After searching for RTS with this style, the team has found three that will be used as reference when creating the UI elements (also, there are some sprites prepared to use from two of these three games), these games will be listed hereunder:
 * [Age of Empires II](https://en.wikipedia.org/wiki/Age_of_Empires_II):
