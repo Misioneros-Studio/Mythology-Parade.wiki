@@ -225,6 +225,26 @@ The encampment is a building which principal use is producing and spawning units
 <br>
 
 # Map
+## Basic pillars for the map
+* Gameplay Symmetry: the first map will be a simple land where the player will have the same opportunities as the IA to manage it way to play against the console. Resources/Sizes/Areas are the same in each two parts of the map(Nordic/Greek).
+
+* Defensible positions: small empty areas where the player will have each own base, this is the initial position of the player and is designed to be the most difficult area to attack. 
+
+* Narrow passages: to make more dynamic the gameplay, the map won’t be full empty, it will have mountains, lakes and differents kind of assets to change it relieve and make it funnier to think your own tactics and strategies, although this map will only have one floor level. We will use mountain and water as non walkable assets to accomplish this objective.
+
+* Capturing buildings: for this first idea the urban cities to conquer will not be in the map but we will have it in mind for next versions.
+
+* Art asymmetry: for more immersion and fun the tiles/textures/props/assets of the map won’t be symmetric at all, accomplishing a symmetric gameplay design but not a simple art design.
+
+## Technical characteristics:
+* The map will be 150x150 tiles.
+* Each tile is 128x64px.
+* It will have two types of assets: interaction and non-interaction assets.
+* It will be created with two types of tiles: walkable and non walkable tiles.
+
+## Version 0.5 of the map
+This version was just the first look of different assets and the first design of the map that will be modified in a future version.
+
 
 # Units
 ## Combat Units
