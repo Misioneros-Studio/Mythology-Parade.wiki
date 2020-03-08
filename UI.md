@@ -6,6 +6,7 @@
 ## Flow Diagram
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/UI/WorkflowUI.png)
 
+In this image we have the flow diagram of the game, that shows all the UI layouts of the different screens appearing in the game (most of them menus). As shown in the image, when the player starts the game, it is shown a menu with different menus that prompt messages or take to a new screen. After starting a new game, the player is shown with the HUD (explained later in the next section with other screen's layouts) and if the key "Esc" is pressed, a menu will be shown with a lot of buttons (mostly all of them, after being pressed, show a confirmation message). When the player wins or loses the game (or surrenders) a message will appear indicating that the game is over and whether the player has won or lost the game, then the player will be taken to the first menu, where the cycle will be repeated. 
 
 ## Layouts explained
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/UI/in%20game.png)
