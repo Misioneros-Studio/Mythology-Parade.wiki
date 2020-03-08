@@ -21,7 +21,7 @@
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/UI/tutorial.png)
 ## Art point of view of UI
 Even though there are some sprites ready to be used in the making of the game (see the next section), because most elements of the UI are static and of a small dimensions, this team has decided to create some of the elements of the UI of this game. However, in order to do it, the team needs some visual referents to help them maintain the same art style throughout the game. Because the game is about greek and nordic mythology, the style is decided to be of old European civilizations (like the Greeks, Vikings or Romans). After searching for RTS with this style, the team has found three that will be used as reference when creating the UI elements (also, there are some sprites prepared to use from two of these three games), these games will be listed hereunder:
-* Age of Empires II:
+* [Age of Empires II](https://en.wikipedia.org/wiki/Age_of_Empires_II):
 
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/UI/age%20of%20empires%20II%20menus.jpg)
 
@@ -31,7 +31,7 @@ Menus of the game Age of Empires II
 
 HUD of the game Age of Empires II
 
-* Imperivm III:
+* [Imperivm III](https://en.wikipedia.org/wiki/Imperivm:_Great_Battles_of_Rome):
 
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/UI/Imperivm%20III%20menu.png)
 
@@ -40,7 +40,7 @@ Menus of the game Imperivm III
 
 HUD of the game Imperivm III
 
-* Age of Mythology:
+* [Age of Mythology](https://en.wikipedia.org/wiki/Age_of_Mythology):
 
 ![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/UI/age%20of%20mythology%20menu.jpg)
 
@@ -50,3 +50,4 @@ Menus of the game Age of Mythology
 HUD of the game Age of Mythology
 
 ## Sprites
+[Here](https://github.com/Misioneros-Studio/Mythology-Parade/tree/master/Art/UI) is a list of all the sprites of the UI that are ready to be used in the process of this game (the sprites are from the games [Age of Empires II](https://en.wikipedia.org/wiki/Age_of_Empires_II) and [Imperivm III](https://en.wikipedia.org/wiki/Imperivm:_Great_Battles_of_Rome)).
