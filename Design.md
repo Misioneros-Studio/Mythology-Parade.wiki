@@ -225,6 +225,7 @@ The encampment is a building which principal use is producing and spawning units
 <br>
 
 # Map
+![](https://github.com/Misioneros-Studio/Mythology-Parade/blob/master/Wiki_pics/Design/map.PNG)
 ## Basic pillars for the map
 * Gameplay Symmetry: the first map will be a simple land where the player will have the same opportunities as the IA to manage it way to play against the console. Resources/Sizes/Areas are the same in each two parts of the map(Nordic/Greek).
 
