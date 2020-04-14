@@ -194,7 +194,7 @@ The Monasteries are the buildings focused on lending a helping hand on the playe
 ### Monastery Production
 | PRODUCTION | TYPE | COST | PRODUCTION TIME | 
 | ------------- | ------------- | ------------- | ------------- |
-| [Monk](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#religious-units)| Unit|  0 | 1:30 '|
+| [Monk](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#religious-units)| Unit|  20 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith) | 1:30 '|
 | [Sacrifices](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#sacrifices)| Resource | 40 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 2 ' |
 | [Prayers](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#prayers)| Resource | 40 [faith](https://github.com/Misioneros-Studio/Mythology-Parade/wiki/Design#faith)| 2 ' |<br>
 
